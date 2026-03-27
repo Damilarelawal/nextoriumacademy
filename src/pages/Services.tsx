@@ -5,6 +5,8 @@ import { BookOpen, Target, Users, Code, Globe, Calendar, ArrowRight, CheckCircle
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import codingImg from "@/assets/student-coding.jpg";
+import servicesHeroImg from "@/assets/services-hero.jpg";
+import { motion } from "framer-motion";
 
 const navItems = [
   { id: "tutoring", label: "Academic Tutoring", icon: BookOpen },
@@ -37,17 +39,24 @@ const Services = () => {
       {/* Hero */}
       <section className="relative overflow-hidden" style={{ background: "var(--gradient-hero)" }}>
         <div className="container-wide mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
-          <AnimatedSection>
-            <div className="max-w-3xl text-primary-foreground">
-              <span className="text-accent text-sm font-semibold uppercase tracking-wider">Our Services</span>
-              <h1 className="text-4xl sm:text-5xl font-heading font-bold mt-2 mb-6 leading-[1.1]">
-                Comprehensive Programs for Every Learner
-              </h1>
-              <p className="text-lg text-primary-foreground/80 leading-relaxed max-w-2xl">
-                From core academics to cutting-edge skills, we provide personalized support at every stage of your child's educational journey.
-              </p>
-            </div>
-          </AnimatedSection>
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <AnimatedSection direction="left">
+              <div className="text-primary-foreground">
+                <span className="text-accent text-sm font-semibold uppercase tracking-wider">Our Services</span>
+                <h1 className="text-4xl sm:text-5xl font-heading font-bold mt-2 mb-6 leading-[1.1]">
+                  Comprehensive Programs for Every Learner
+                </h1>
+                <p className="text-lg text-primary-foreground/80 leading-relaxed max-w-2xl">
+                  From core academics to cutting-edge skills, we provide personalized support at every stage of your child's educational journey.
+                </p>
+              </div>
+            </AnimatedSection>
+            <AnimatedSection direction="right" delay={0.2}>
+              <motion.div animate={{ y: [0, -6, 0] }} transition={{ duration: 4, repeat: Infinity }}>
+                <img src={servicesHeroImg} alt="Students learning together" className="rounded-2xl shadow-2xl w-full" width={1024} height={768} />
+              </motion.div>
+            </AnimatedSection>
+          </div>
         </div>
       </section>
 

@@ -3,6 +3,8 @@ import CTASection from "@/components/CTASection";
 import { Heart, Lightbulb, Globe, Award, Users, Rocket, CheckCircle2 } from "lucide-react";
 import mentorImg from "@/assets/mentorship.jpg";
 import familyImg from "@/assets/family-success.jpg";
+import aboutHeroImg from "@/assets/about-hero.jpg";
+import { motion } from "framer-motion";
 
 const coreValues = [
   { icon: Award, title: "Excellence", desc: "We pursue the highest standards in every tutoring session, resource, and interaction." },
@@ -27,17 +29,24 @@ const About = () => (
     {/* Hero */}
     <section className="relative overflow-hidden" style={{ background: "var(--gradient-hero)" }}>
       <div className="container-wide mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24">
-        <AnimatedSection>
-          <div className="max-w-3xl text-primary-foreground">
-            <span className="text-accent text-sm font-semibold uppercase tracking-wider">About Us</span>
-            <h1 className="text-4xl sm:text-5xl font-heading font-bold mt-2 mb-6 leading-[1.1]">
-              Guiding Minds.<br />Shaping Futures.
-            </h1>
-            <p className="text-lg text-primary-foreground/80 leading-relaxed max-w-2xl">
-              Nextorium Academy Consult is a global online tutoring organization empowering students across the USA, Canada, UK, and Europe with the knowledge, skills, and confidence to excel.
-            </p>
-          </div>
-        </AnimatedSection>
+        <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <AnimatedSection direction="left">
+            <div className="text-primary-foreground">
+              <span className="text-accent text-sm font-semibold uppercase tracking-wider">About Us</span>
+              <h1 className="text-4xl sm:text-5xl font-heading font-bold mt-2 mb-6 leading-[1.1]">
+                Guiding Minds.<br />Shaping Futures.
+              </h1>
+              <p className="text-lg text-primary-foreground/80 leading-relaxed max-w-2xl">
+                Nextorium Academy Consult is a global online tutoring organization empowering students across the USA, Canada, UK, and Europe with the knowledge, skills, and confidence to excel.
+              </p>
+            </div>
+          </AnimatedSection>
+          <AnimatedSection direction="right" delay={0.2}>
+            <motion.div animate={{ y: [0, -6, 0] }} transition={{ duration: 4, repeat: Infinity }}>
+              <img src={aboutHeroImg} alt="Diverse students and mentor in classroom" className="rounded-2xl shadow-2xl w-full" width={1024} height={768} />
+            </motion.div>
+          </AnimatedSection>
+        </div>
       </div>
     </section>
 
