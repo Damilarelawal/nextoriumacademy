@@ -126,9 +126,10 @@ const Contact = () => {
 
       {/* Social */}
       <section className="py-10 bg-muted/50 text-center">
-        <p className="text-sm text-muted-foreground mb-3">Find us on social media</p>
+        <p className="text-lg font-heading font-semibold mb-2">"Every great achievement begins with a single conversation. Let's start yours."</p>
+        <p className="text-sm text-muted-foreground mb-4">Find us on social media</p>
         <div className="flex items-center justify-center gap-3">
-          {["Facebook", "X", "Instagram", "LinkedIn", "YouTube", "WhatsApp", "TikTok"].map((platform) => (
+          {["Facebook", "X", "Instagram", "LinkedIn", "YouTube", "TikTok"].map((platform) => (
             <a key={platform} href="#" className="text-xs font-medium text-accent hover:underline">{platform}</a>
           ))}
         </div>
