@@ -6,7 +6,6 @@ import { Link } from "react-router-dom";
 import { useState } from "react";
 import blogHeroImg from "@/assets/blog-hero.jpg";
 import { motion } from "framer-motion";
-import { useState } from "react";
 
 const categories = [
   { icon: BookOpen, title: "Study Tips & Learning Strategies", desc: "Proven methods to boost academic performance and build lasting study habits." },
