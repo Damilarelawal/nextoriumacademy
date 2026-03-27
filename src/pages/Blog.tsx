@@ -4,6 +4,8 @@ import { BookOpen, Target, Users, Heart, Code, Globe, ArrowRight, Mail } from "l
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { useState } from "react";
+import blogHeroImg from "@/assets/blog-hero.jpg";
+import { motion } from "framer-motion";
 
 const categories = [
   { icon: BookOpen, title: "Study Tips & Learning Strategies", desc: "Proven methods to boost academic performance and build lasting study habits." },
@@ -28,17 +30,24 @@ const Blog = () => {
     <main>
       <section className="relative overflow-hidden" style={{ background: "var(--gradient-hero)" }}>
         <div className="container-wide mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
-          <AnimatedSection>
-            <div className="max-w-3xl text-primary-foreground">
-              <span className="text-accent text-sm font-semibold uppercase tracking-wider">Blog & Resources</span>
-              <h1 className="text-4xl sm:text-5xl font-heading font-bold mt-2 mb-6 leading-[1.1]">
-                Insights for Students, Parents & Educators
-              </h1>
-              <p className="text-lg text-primary-foreground/80 leading-relaxed max-w-2xl">
-                Expert advice, learning strategies, and inspiring stories to support your educational journey.
-              </p>
-            </div>
-          </AnimatedSection>
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <AnimatedSection direction="left">
+              <div className="text-primary-foreground">
+                <span className="text-accent text-sm font-semibold uppercase tracking-wider">Blog & Resources</span>
+                <h1 className="text-4xl sm:text-5xl font-heading font-bold mt-2 mb-6 leading-[1.1]">
+                  Insights for Students, Parents & Educators
+                </h1>
+                <p className="text-lg text-primary-foreground/80 leading-relaxed max-w-2xl">
+                  Expert advice, learning strategies, and inspiring stories to support your educational journey.
+                </p>
+              </div>
+            </AnimatedSection>
+            <AnimatedSection direction="right" delay={0.2}>
+              <motion.div animate={{ y: [0, -6, 0] }} transition={{ duration: 4, repeat: Infinity }}>
+                <img src={blogHeroImg} alt="Students reading and learning together" className="rounded-2xl shadow-2xl w-full" width={1024} height={768} />
+              </motion.div>
+            </AnimatedSection>
+          </div>
         </div>
       </section>
 
