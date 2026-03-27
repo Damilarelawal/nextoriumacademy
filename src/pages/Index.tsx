@@ -82,15 +82,15 @@ const Index = () => (
                 <Button asChild size="lg" className="bg-gold text-gold-foreground hover:bg-gold/90 rounded-full px-8 text-base font-semibold">
                   <Link to="/contact">Get Started <ArrowRight className="ml-2 w-4 h-4" /></Link>
                 </Button>
-                <Button asChild size="lg" variant="outline" className="rounded-full px-8 text-base border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10">
+                <Button asChild size="lg" className="rounded-full px-8 text-base bg-transparent border-2 border-primary-foreground/50 text-primary-foreground hover:bg-primary-foreground/10 hover:border-primary-foreground/80">
                   <Link to="/contact">Book a Free Consultation</Link>
                 </Button>
               </div>
-              <div className="mt-8 trust-strip text-primary-foreground/60 text-xs sm:text-sm">
-                <span>Personalized tutoring</span>
-                <span>Global mentorship</span>
-                <span>International test prep</span>
-                <span>Future-ready skills</span>
+              <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-primary-foreground/70 text-xs sm:text-sm">
+                <span className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-accent" /> Personalized tutoring</span>
+                <span className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-accent" /> Global mentorship</span>
+                <span className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-accent" /> International test prep</span>
+                <span className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-accent" /> Future-ready skills</span>
               </div>
             </div>
           </AnimatedSection>

@@ -15,8 +15,9 @@ const AnnouncementBar = () => {
         </span>
         <Link
           to="/contact"
-          className="ml-2 inline-flex items-center px-3 py-0.5 rounded-full bg-gold text-gold-foreground text-xs font-bold hover:opacity-90 transition-opacity"
+          className="ml-2 inline-flex items-center px-3 py-0.5 rounded-full bg-gold text-gold-foreground text-xs font-bold hover:opacity-90 transition-opacity animate-pulse-glow"
         >
+          <Sparkles className="w-3 h-3 mr-1 animate-spin-slow" />
           Claim Offer
         </Link>
       </div>

@@ -37,7 +37,7 @@ const CTASection = ({
                 {primaryCta} <ArrowRight className="ml-2 w-4 h-4" />
               </Link>
             </Button>
-            <Button asChild size="lg" variant="outline" className="rounded-full px-8 text-base border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10">
+            <Button asChild size="lg" className="rounded-full px-8 text-base bg-transparent border-2 border-primary-foreground/50 text-primary-foreground hover:bg-primary-foreground/10 hover:border-primary-foreground/80">
               <Link to={secondaryHref}>{secondaryCta}</Link>
             </Button>
           </div>
