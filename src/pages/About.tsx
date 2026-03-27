@@ -63,9 +63,12 @@ const About = () => (
             <p className="text-muted-foreground leading-relaxed mb-4">
               Nextorium provides personalized, high-quality learning support through one-on-one tutoring, small group classes, test preparation, and self-paced digital courses. We believe every student deserves access to world-class education, regardless of where they live.
             </p>
-            <p className="text-muted-foreground leading-relaxed">
-              Our name tells our story: <strong>"Next"</strong> represents what's ahead — the future, possibility, and progress. <strong>"Orium"</strong> evokes a place of growth and nurturing. Together, Nextorium is the space where students discover what's next and grow into their full potential.
-            </p>
+             <p className="text-muted-foreground leading-relaxed mb-4">
+               Our name tells our story: <strong>"Next"</strong> represents what's ahead — the next level of learning, the next generation of thinkers, and the next step toward opportunity. <strong>"Orium"</strong> evokes a place of growth and nurturing. Together, Nextorium is the space where students discover what's next and grow into their full potential.
+             </p>
+             <p className="text-muted-foreground leading-relaxed">
+               Founded by a passionate educator with a vision to reimagine tutoring and mentorship, Nextorium Academy Consult stands as a hub for growth — academic, personal, and social.
+             </p>
           </AnimatedSection>
         </div>
       </div>

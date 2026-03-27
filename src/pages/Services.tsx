@@ -90,9 +90,9 @@ const Services = () => {
           </AnimatedSection>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { title: "Primary School", sub: "Grades 1–5 / KS1–KS2", items: ["Math & Numeracy", "English & Reading", "Science", "Homework Help"] },
-              { title: "Middle School", sub: "Grades 6–8 / KS3 / Lower Secondary", items: ["All Core Subjects", "Study Skills", "Transition Readiness", "Social Sciences"] },
-              { title: "High School", sub: "Grades 9–12 / GCSE / A-Level / Upper Secondary", items: ["Advanced Math & Science", "Literature & Humanities", "College/Career Prep", "Exam Readiness"] },
+              { title: "Primary School", sub: "Grades 1–5 / KS1–KS2", items: ["Mathematics & Numeracy", "English Language & Literature", "Basic & Applied Sciences", "Homework Help"] },
+              { title: "Middle School", sub: "Grades 6–8 / KS3 / Lower Secondary", items: ["All Core Subjects", "Economics & Social Studies", "Study Skills", "Transition Readiness"] },
+              { title: "High School", sub: "Grades 9–12 / GCSE / A-Level / Upper Secondary", items: ["Further Math & Physics", "Chemistry & Biology", "Literature & Humanities", "College/Career Prep"] },
             ].map((level, i) => (
               <AnimatedSection key={level.title} delay={i * 0.1}>
                 <div className="premium-card h-full">
@@ -220,11 +220,26 @@ const Services = () => {
             <div className="max-w-3xl mb-8">
               <span className="text-accent text-sm font-semibold uppercase tracking-wider">Educational Outreach</span>
               <h2 className="text-3xl sm:text-4xl font-heading font-bold mt-2 mb-4">Widening Access, Building Community</h2>
-              <p className="text-muted-foreground leading-relaxed">
-                Through workshops, partnerships, and after-school support, we bring quality education to underserved communities and create pathways to opportunity.
+              <p className="text-muted-foreground leading-relaxed mb-6">
+                Education should reach everyone, not just those who can afford it. Through our outreach initiatives, Nextorium partners with schools, community centers, and NGOs to expand access to learning.
               </p>
             </div>
           </AnimatedSection>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {[
+              "Free and subsidized tutoring for rural and low-income students",
+              "Teacher training and digital education workshops",
+              "Learning resource drives and mobile classrooms",
+              "Mentorship connecting university students with secondary learners",
+            ].map((item, i) => (
+              <AnimatedSection key={item} delay={i * 0.08}>
+                <div className="premium-card h-full">
+                  <CheckCircle2 className="w-5 h-5 text-accent mb-3" />
+                  <p className="text-sm text-muted-foreground leading-relaxed">{item}</p>
+                </div>
+              </AnimatedSection>
+            ))}
+          </div>
         </div>
       </section>
 

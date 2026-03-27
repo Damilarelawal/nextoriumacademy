@@ -37,10 +37,10 @@ const enrollSteps = [
 ];
 
 const testimonials = [
-  { name: "Adaeze O.", role: "Parent, USA", quote: "Nextorium transformed my son's approach to math. His confidence skyrocketed within weeks.", rating: 5 },
-  { name: "James K.", role: "Student, UK", quote: "The GCSE prep was exactly what I needed. My tutor made complex topics feel manageable.", rating: 5 },
+  { name: "Adaeze O.", role: "Parent, Lagos, Nigeria", quote: "My son's confidence in math has grown tremendously since joining Nextorium.", rating: 5 },
+  { name: "James K.", role: "Student, United States", quote: "Nextorium helped me score above 1400 on the SAT. The mentorship made all the difference.", rating: 5 },
   { name: "Priya S.", role: "Parent, Canada", quote: "The mentorship program gave my daughter clarity on her career path. Truly invaluable.", rating: 5 },
-  { name: "Emeka N.", role: "Student, Europe", quote: "I learned coding and web development alongside my school subjects. Best decision ever!", rating: 5 },
+  { name: "Emeka N.", role: "Student, UK", quote: "The GCSE prep was exactly what I needed. My tutor made complex topics feel manageable.", rating: 5 },
 ];
 
 const faqs = [
@@ -123,8 +123,29 @@ const Index = () => (
       </div>
     </section>
 
-    {/* What We Do */}
+    {/* About Preview */}
     <section className="section-padding bg-background">
+      <div className="container-wide mx-auto">
+        <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <AnimatedSection direction="left">
+            <img src={tutoringImg} alt="Mentor guiding a student" className="rounded-2xl shadow-lg w-full" loading="lazy" width={800} height={600} />
+          </AnimatedSection>
+          <AnimatedSection direction="right" delay={0.1}>
+            <span className="text-accent text-sm font-semibold uppercase tracking-wider">About Us</span>
+            <h2 className="text-3xl sm:text-4xl font-heading font-bold mt-2 mb-4">More Than a Tutoring Platform — A Movement for Lifelong Learning</h2>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              At Nextorium, we believe learning should spark growth beyond the classroom. Our academy connects students, mentors, and educators from around the world to create pathways for academic excellence, personal development, and opportunity.
+            </p>
+            <Link to="/about" className="inline-flex items-center text-accent font-semibold text-sm hover:underline">
+              Read Our Story <ArrowRight className="ml-1 w-4 h-4" />
+            </Link>
+          </AnimatedSection>
+        </div>
+      </div>
+    </section>
+
+    {/* What We Do */}
+    <section className="section-padding bg-muted/50">
       <div className="container-wide mx-auto">
         <AnimatedSection>
           <div className="text-center mb-14">

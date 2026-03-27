@@ -129,6 +129,16 @@ const Careers = () => {
         </div>
       </section>
 
+      {/* Closing */}
+      <section className="py-12 bg-muted/50">
+        <div className="container-narrow mx-auto text-center">
+          <AnimatedSection>
+            <p className="text-lg font-heading font-semibold text-foreground mb-2">At Nextorium, you don't just teach — you transform lives.</p>
+            <p className="text-muted-foreground text-sm">Join us in building a world where every learner has the tools and mentorship to reach their full potential.</p>
+          </AnimatedSection>
+        </div>
+      </section>
+
       <CTASection headline="Not Ready to Apply? Let's Talk." description="Have questions about working with Nextorium? Reach out and we'll be happy to chat." primaryCta="Contact Us" secondaryCta="Learn More About Us" secondaryHref="/about" />
     </main>
   );

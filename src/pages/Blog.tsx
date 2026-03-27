@@ -17,10 +17,12 @@ const categories = [
 ];
 
 const featuredPosts = [
-  { title: "5 Study Habits That Top Students Swear By", category: "Study Tips", date: "Mar 20, 2026", readTime: "5 min read" },
-  { title: "How to Choose the Right Exam Prep Strategy for Your Child", category: "Test Preparation", date: "Mar 18, 2026", readTime: "7 min read" },
-  { title: "Why Coding Skills Matter Even for Non-Tech Careers", category: "Future Skills", date: "Mar 15, 2026", readTime: "4 min read" },
-  { title: "A Parent's Guide to Supporting Remote Learning", category: "Parenting", date: "Mar 12, 2026", readTime: "6 min read" },
+  { title: "How to Ace the Digital SAT — 2025 Edition", category: "Test Preparation", date: "Mar 20, 2026", readTime: "7 min read" },
+  { title: "SAT vs. ACT — Which Test Is Right for You?", category: "Test Preparation", date: "Mar 18, 2026", readTime: "6 min read" },
+  { title: "Why Every Student Needs a Mentor", category: "Mentorship", date: "Mar 15, 2026", readTime: "5 min read" },
+  { title: "How to Prepare for the IELTS in 8 Weeks", category: "Test Preparation", date: "Mar 12, 2026", readTime: "8 min read" },
+  { title: "Mastering IGCSE Science: What Every Student Should Know", category: "Study Tips", date: "Mar 10, 2026", readTime: "6 min read" },
+  { title: "Creating a Learning-Friendly Home Environment", category: "Parenting", date: "Mar 8, 2026", readTime: "4 min read" },
 ];
 
 const Blog = () => {
@@ -104,8 +106,8 @@ const Blog = () => {
         <div className="container-narrow mx-auto text-center">
           <AnimatedSection>
             <Mail className="w-10 h-10 text-accent mx-auto mb-4" />
-            <h2 className="text-2xl sm:text-3xl font-heading font-bold mb-3">Stay in the Loop</h2>
-            <p className="text-muted-foreground mb-6 max-w-lg mx-auto">Get the latest learning tips, resources, and updates from Nextorium delivered to your inbox.</p>
+            <h2 className="text-2xl sm:text-3xl font-heading font-bold mb-3">Stay Connected. Keep Learning.</h2>
+            <p className="text-muted-foreground mb-6 max-w-lg mx-auto">Join our community of students, parents, and educators receiving curated articles, study tips, and learning opportunities straight to their inbox.</p>
             <form onSubmit={(e) => e.preventDefault()} className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
               <input
                 type="email"
