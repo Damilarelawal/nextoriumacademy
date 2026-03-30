@@ -81,6 +81,29 @@ const ChatBot = () => {
 
   return (
     <>
+      {/* Welcome Bubble */}
+      <AnimatePresence>
+        {showBubble && !isOpen && (
+          <motion.div
+            initial={{ opacity: 0, y: 10, scale: 0.9 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: 10, scale: 0.9 }}
+            className="fixed bottom-[88px] right-6 z-50 max-w-[260px] bg-card border border-border rounded-2xl rounded-br-md shadow-xl px-4 py-3 cursor-pointer"
+            onClick={() => { setShowBubble(false); setBubbleDismissed(true); setIsOpen(true); }}
+          >
+            <button
+              onClick={(e) => { e.stopPropagation(); setShowBubble(false); setBubbleDismissed(true); }}
+              className="absolute -top-2 -right-2 w-5 h-5 rounded-full bg-muted border border-border flex items-center justify-center text-muted-foreground hover:text-foreground"
+            >
+              <X className="w-3 h-3" />
+            </button>
+            <p className="text-sm text-foreground leading-snug">
+              👋 Hi! Need help with programs, pricing, or enrollment? <span className="text-accent font-semibold">Chat with me!</span>
+            </p>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
       {/* Toggle */}
       <AnimatePresence>
         {!isOpen && (
@@ -88,7 +111,7 @@ const ChatBot = () => {
             initial={{ scale: 0 }}
             animate={{ scale: 1 }}
             exit={{ scale: 0 }}
-            onClick={() => setIsOpen(true)}
+            onClick={() => { setShowBubble(false); setBubbleDismissed(true); setIsOpen(true); }}
             className="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-accent text-accent-foreground shadow-lg hover:shadow-xl transition-shadow flex items-center justify-center"
             aria-label="Open chat"
           >
