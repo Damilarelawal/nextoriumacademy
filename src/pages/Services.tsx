@@ -27,11 +27,11 @@ type Region = "usa" | "uk" | "canada" | "international";
 const Services = () => {
   const [activeRegion, setActiveRegion] = useState<Region>("usa");
 
-  const regionExams: Record<Region, { label: string; exams: string[] }> = {
-    usa: { label: "🇺🇸 USA", exams: usaExams },
-    uk: { label: "🇬🇧 UK", exams: ukExams },
-    canada: { label: "🇨🇦 Canada", exams: canadaExams },
-    international: { label: "🌍 International", exams: intlExams },
+  const regionExams: Record<Region, { label: string; flag: string; exams: string[] }> = {
+    usa: { label: "USA", flag: "US", exams: usaExams },
+    uk: { label: "UK", flag: "GB", exams: ukExams },
+    canada: { label: "Canada", flag: "CA", exams: canadaExams },
+    international: { label: "International", flag: "🌍", exams: intlExams },
   };
 
   return (
@@ -132,18 +132,33 @@ const Services = () => {
               <p className="text-muted-foreground leading-relaxed">Targeted preparation with practice tests, study plans, and expert tutors for 20+ standardized exams.</p>
             </div>
           </AnimatedSection>
-          <div className="flex gap-2 mb-8 flex-wrap">
-            {(Object.keys(regionExams) as Region[]).map((r) => (
-              <button
-                key={r}
-                onClick={() => setActiveRegion(r)}
-                className={`px-4 py-2 rounded-full text-sm font-medium transition-colors ${
-                  activeRegion === r ? "bg-accent text-accent-foreground" : "bg-muted text-muted-foreground hover:bg-accent/10"
-                }`}
-              >
-                {regionExams[r].label}
-              </button>
-            ))}
+          <div className="flex gap-3 mb-8 flex-wrap">
+            {(Object.keys(regionExams) as Region[]).map((r) => {
+              const region = regionExams[r];
+              const isActive = activeRegion === r;
+              return (
+                <button
+                  key={r}
+                  onClick={() => setActiveRegion(r)}
+                  className={`flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold transition-all border ${
+                    isActive
+                      ? "bg-accent text-accent-foreground border-accent shadow-md"
+                      : "bg-card text-foreground border-border hover:border-accent/50 hover:bg-accent/5"
+                  }`}
+                >
+                  {region.flag.length <= 3 ? (
+                    <img
+                      src={`https://flagcdn.com/w40/${region.flag.toLowerCase()}.png`}
+                      alt={region.label}
+                      className="w-5 h-4 object-cover rounded-sm"
+                    />
+                  ) : (
+                    <span className="text-base">{region.flag}</span>
+                  )}
+                  {region.label}
+                </button>
+              );
+            })}
           </div>
           <AnimatedSection>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
