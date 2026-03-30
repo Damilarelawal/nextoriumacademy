@@ -27,11 +27,11 @@ type Region = "usa" | "uk" | "canada" | "international";
 const Services = () => {
   const [activeRegion, setActiveRegion] = useState<Region>("usa");
 
-  const regionExams: Record<Region, { label: string; exams: string[] }> = {
-    usa: { label: "🇺🇸 USA", exams: usaExams },
-    uk: { label: "🇬🇧 UK", exams: ukExams },
-    canada: { label: "🇨🇦 Canada", exams: canadaExams },
-    international: { label: "🌍 International", exams: intlExams },
+  const regionExams: Record<Region, { label: string; flag: string; exams: string[] }> = {
+    usa: { label: "USA", flag: "US", exams: usaExams },
+    uk: { label: "UK", flag: "GB", exams: ukExams },
+    canada: { label: "Canada", flag: "CA", exams: canadaExams },
+    international: { label: "International", flag: "🌍", exams: intlExams },
   };
 
   return (
