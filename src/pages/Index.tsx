@@ -30,11 +30,6 @@ const differentiators = [
   { icon: Sun, title: "Holiday Growth Sessions", desc: "Holiday programs covering future planning, personal development, and skill-building." },
 ];
 
-const enrollSteps = [
-  { num: "01", title: "Share Your Goals", desc: "Tell us about your child's academic needs, interests, and aspirations." },
-  { num: "02", title: "Get a Personalized Plan", desc: "We design a tailored learning roadmap with the right tutors and resources." },
-  { num: "03", title: "Book Your Free Consultation", desc: "Meet with our advisors and start your child's journey — first month free!" },
-];
 
 const testimonials = [
   { name: "Adaeze O.", role: "Parent, Lagos, Nigeria", quote: "My son's confidence in math has grown tremendously since joining Nextorium.", rating: 5 },
@@ -196,36 +191,6 @@ const Index = () => (
       </div>
     </section>
 
-    {/* Enrollment Steps */}
-    <section className="section-padding bg-background">
-      <div className="container-wide mx-auto">
-        <AnimatedSection>
-          <div className="text-center mb-14">
-            <span className="text-accent text-sm font-semibold uppercase tracking-wider">Get Started</span>
-            <h2 className="text-3xl sm:text-4xl font-heading font-bold mt-2 mb-4">Start Enrolling in 3 Simple Steps</h2>
-          </div>
-        </AnimatedSection>
-        <div className="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
-          {enrollSteps.map((step, i) => (
-            <AnimatedSection key={step.num} delay={i * 0.15}>
-              <div className="text-center relative">
-                <div className="text-5xl font-heading font-bold text-accent/15 mb-2">{step.num}</div>
-                <h3 className="font-heading font-semibold text-xl mb-2">{step.title}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">{step.desc}</p>
-                {i < 2 && <ChevronRight className="hidden md:block absolute top-8 -right-6 w-8 h-8 text-accent/30" />}
-              </div>
-            </AnimatedSection>
-          ))}
-        </div>
-        <AnimatedSection delay={0.4}>
-          <div className="text-center mt-10">
-            <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 rounded-full px-8">
-              <Link to="/contact">Start Enrollment <ArrowRight className="ml-2 w-4 h-4" /></Link>
-            </Button>
-          </div>
-        </AnimatedSection>
-      </div>
-    </section>
 
     {/* Services Spotlight */}
     <section className="section-padding bg-muted/50">
