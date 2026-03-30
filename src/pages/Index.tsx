@@ -30,11 +30,6 @@ const differentiators = [
   { icon: Sun, title: "Holiday Growth Sessions", desc: "Holiday programs covering future planning, personal development, and skill-building." },
 ];
 
-const enrollSteps = [
-  { num: "01", title: "Share Your Goals", desc: "Tell us about your child's academic needs, interests, and aspirations." },
-  { num: "02", title: "Get a Personalized Plan", desc: "We design a tailored learning roadmap with the right tutors and resources." },
-  { num: "03", title: "Book Your Free Consultation", desc: "Meet with our advisors and start your child's journey — first month free!" },
-];
 
 const testimonials = [
   { name: "Adaeze O.", role: "Parent, Lagos, Nigeria", quote: "My son's confidence in math has grown tremendously since joining Nextorium.", rating: 5 },
