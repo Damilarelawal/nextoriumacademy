@@ -39,6 +39,8 @@ function getBotResponse(input: string): string {
 
 const ChatBot = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const [showBubble, setShowBubble] = useState(false);
+  const [bubbleDismissed, setBubbleDismissed] = useState(false);
   const [messages, setMessages] = useState<Message[]>([
     { role: "bot", content: "Hi there! 👋 I'm your Nextorium assistant. How can I help you today?\n\nYou can ask me about our programs, pricing, exams, or how to enroll. Your **first month is free** for new students!" },
   ]);
@@ -48,6 +50,24 @@ const ChatBot = () => {
   useEffect(() => {
     endRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages]);
+
+  // Welcome bubble popup after 3 seconds
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      if (!isOpen && !bubbleDismissed) {
+        setShowBubble(true);
+      }
+    }, 3000);
+    return () => clearTimeout(timer);
+  }, []);
+
+  // Auto-hide bubble after 8 seconds
+  useEffect(() => {
+    if (showBubble) {
+      const hide = setTimeout(() => setShowBubble(false), 8000);
+      return () => clearTimeout(hide);
+    }
+  }, [showBubble]);
 
   const sendMessage = (text: string) => {
     if (!text.trim()) return;
