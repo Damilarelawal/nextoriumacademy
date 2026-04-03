@@ -129,8 +129,14 @@ const Contact = () => {
         <p className="text-lg font-heading font-semibold mb-2">"Every great achievement begins with a single conversation. Let's start yours."</p>
         <p className="text-sm text-muted-foreground mb-4">Find us on social media</p>
         <div className="flex items-center justify-center gap-3">
-          {["Facebook", "X", "Instagram", "LinkedIn", "YouTube", "TikTok"].map((platform) => (
-            <a key={platform} href="#" className="text-xs font-medium text-accent hover:underline">{platform}</a>
+          {[
+            { name: "TikTok", href: "https://www.tiktok.com/@nextoriumacademyconsult" },
+            { name: "Instagram", href: "https://www.instagram.com/nextoriumacademyconsult/" },
+            { name: "X", href: "https://x.com/Nextorium" },
+            { name: "LinkedIn", href: "https://linkedin.com" },
+            { name: "YouTube", href: "https://www.youtube.com/channel/UCGIw_WohmM7_Pozf4qdD2KA" },
+          ].map((platform) => (
+            <a key={platform.name} href={platform.href} target="_blank" rel="noopener noreferrer" className="text-xs font-medium text-accent hover:underline">{platform.name}</a>
           ))}
         </div>
       </section>

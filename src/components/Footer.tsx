@@ -17,7 +17,7 @@ const footerLinks = {
   "Support": [
     { label: "FAQ", href: "/#faq" },
     { label: "Book Consultation", href: "/contact" },
-    { label: "info@nextoriumacademy.com", href: "mailto:info@nextoriumacademy.com" },
+    { label: "nextoriumacademy@gmail.com", href: "mailto:nextoriumacademy@gmail.com" },
   ],
 };
 
