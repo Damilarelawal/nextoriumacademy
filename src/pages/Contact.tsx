@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { useToast } from "@/hooks/use-toast";
 
 const contactInfo = [
-  { icon: Mail, title: "Email Us", value: "info@nextoriumacademy.com", href: "mailto:info@nextoriumacademy.com" },
+  { icon: Mail, title: "Email Us", value: "nextoriumacademy@gmail.com", href: "mailto:nextoriumacademy@gmail.com" },
   { icon: Phone, title: "WhatsApp", value: "Contact via WhatsApp", href: "https://wa.me/" },
   { icon: Clock, title: "Hours", value: "Mon–Sat: 24 hours | Sun: Closed", href: "" },
   { icon: MapPin, title: "Locations", value: "USA • Canada • UK • Europe", href: "" },
