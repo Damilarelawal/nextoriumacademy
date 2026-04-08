@@ -88,7 +88,7 @@ const ChatBot = () => {
             initial={{ opacity: 0, y: 10, scale: 0.9 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 10, scale: 0.9 }}
-            className="fixed bottom-[88px] right-6 z-50 max-w-[260px] bg-card border border-border rounded-2xl rounded-br-md shadow-xl px-4 py-3 cursor-pointer"
+            className="fixed bottom-[100px] right-6 z-50 max-w-[240px] bg-card border border-border rounded-2xl rounded-br-md shadow-xl px-4 py-3 cursor-pointer"
             onClick={() => { setShowBubble(false); setBubbleDismissed(true); setIsOpen(true); }}
           >
             <button
