@@ -1,11 +1,12 @@
 import AnimatedSection from "@/components/AnimatedSection";
 import CTASection from "@/components/CTASection";
-import { BookOpen, Target, Users, Heart, Code, Globe, ArrowRight, Mail } from "lucide-react";
+import { BookOpen, Target, Users, Heart, Code, Globe, ArrowRight, Mail, Clock, Calendar } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { useState } from "react";
 import blogHeroImg from "@/assets/blog-hero.jpg";
 import { motion } from "framer-motion";
+import { articles } from "@/data/articles";
 
 const categories = [
   { icon: BookOpen, title: "Study Tips & Learning Strategies", desc: "Proven methods to boost academic performance and build lasting study habits." },
@@ -16,20 +17,14 @@ const categories = [
   { icon: Globe, title: "Outreach & Impact Stories", desc: "How we're making a difference in communities around the world." },
 ];
 
-const featuredPosts = [
-  { title: "How to Ace the Digital SAT — 2025 Edition", category: "Test Preparation", date: "Mar 20, 2026", readTime: "7 min read" },
-  { title: "SAT vs. ACT — Which Test Is Right for You?", category: "Test Preparation", date: "Mar 18, 2026", readTime: "6 min read" },
-  { title: "Why Every Student Needs a Mentor", category: "Mentorship", date: "Mar 15, 2026", readTime: "5 min read" },
-  { title: "How to Prepare for the IELTS in 8 Weeks", category: "Test Preparation", date: "Mar 12, 2026", readTime: "8 min read" },
-  { title: "Mastering IGCSE Science: What Every Student Should Know", category: "Study Tips", date: "Mar 10, 2026", readTime: "6 min read" },
-  { title: "Creating a Learning-Friendly Home Environment", category: "Parenting", date: "Mar 8, 2026", readTime: "4 min read" },
-];
-
 const Blog = () => {
   const [email, setEmail] = useState("");
+  const featured = articles.filter(a => a.featured);
+  const rest = articles.filter(a => !a.featured);
 
   return (
     <main>
+      {/* Hero */}
       <section className="relative overflow-hidden" style={{ background: "var(--gradient-hero)" }}>
         <div className="container-wide mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -46,9 +41,100 @@ const Blog = () => {
             </AnimatedSection>
             <AnimatedSection direction="right" delay={0.2}>
               <motion.div animate={{ y: [0, -6, 0] }} transition={{ duration: 4, repeat: Infinity }}>
-                <img src={blogHeroImg} alt="Students reading and learning together" className="rounded-2xl shadow-2xl w-full" width={1024} height={768} />
+                <img src={blogHeroImg} alt="Students reading and learning together" className="rounded-2xl shadow-2xl w-full" width={1024} height={768} loading="lazy" />
               </motion.div>
             </AnimatedSection>
+          </div>
+        </div>
+      </section>
+
+      {/* Featured Articles — Large cards */}
+      <section className="section-padding bg-background">
+        <div className="container-wide mx-auto">
+          <AnimatedSection>
+            <h2 className="text-2xl sm:text-3xl font-heading font-bold mb-10">Featured Articles</h2>
+          </AnimatedSection>
+          <div className="grid lg:grid-cols-2 gap-8">
+            {featured.map((post, i) => (
+              <AnimatedSection key={post.id} delay={i * 0.12}>
+                <Link to={`/blog/${post.slug}`} className="group block">
+                  <div className="premium-card p-0 overflow-hidden hover:-translate-y-1.5 hover:shadow-lg transition-all duration-300">
+                    <div className="aspect-[16/9] overflow-hidden">
+                      <img
+                        src={post.image}
+                        alt={post.title}
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        loading="lazy"
+                      />
+                    </div>
+                    <div className="p-6 sm:p-8">
+                      <div className="flex flex-wrap items-center gap-2 mb-3">
+                        <span className="text-xs font-medium text-accent bg-accent/10 px-2.5 py-0.5 rounded-full">{post.category}</span>
+                        {post.tags.slice(0, 2).map(tag => (
+                          <span key={tag} className="text-xs text-muted-foreground bg-muted px-2 py-0.5 rounded-full">{tag}</span>
+                        ))}
+                      </div>
+                      <h3 className="font-heading font-bold text-xl sm:text-2xl mb-3 group-hover:text-accent transition-colors leading-tight">{post.title}</h3>
+                      <p className="text-muted-foreground text-sm leading-relaxed mb-4 line-clamp-2">{post.summary}</p>
+                      <div className="flex items-center justify-between">
+                        <div className="flex items-center gap-3 text-xs text-muted-foreground">
+                          <span className="font-medium text-foreground">{post.author}</span>
+                          <span className="flex items-center gap-1"><Calendar className="w-3 h-3" />{post.date}</span>
+                          <span className="flex items-center gap-1"><Clock className="w-3 h-3" />{post.readTime}</span>
+                        </div>
+                        <span className="text-accent text-sm font-medium flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+                          Read <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </Link>
+              </AnimatedSection>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* All Articles — List/card layout */}
+      <section className="section-padding bg-muted/50">
+        <div className="container-wide mx-auto">
+          <AnimatedSection>
+            <h2 className="text-2xl font-heading font-bold mb-8">Latest Articles</h2>
+          </AnimatedSection>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {rest.map((post, i) => (
+              <AnimatedSection key={post.id} delay={i * 0.08}>
+                <Link to={`/blog/${post.slug}`} className="group block h-full">
+                  <div className="premium-card p-0 overflow-hidden h-full hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex flex-col">
+                    <div className="aspect-[16/10] overflow-hidden">
+                      <img
+                        src={post.image}
+                        alt={post.title}
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        loading="lazy"
+                      />
+                    </div>
+                    <div className="p-5 sm:p-6 flex flex-col flex-1">
+                      <div className="flex items-center gap-2 mb-2">
+                        <span className="text-xs font-medium text-accent bg-accent/10 px-2 py-0.5 rounded-full">{post.category}</span>
+                      </div>
+                      <h3 className="font-heading font-semibold text-lg mb-2 group-hover:text-accent transition-colors leading-snug">{post.title}</h3>
+                      <p className="text-sm text-muted-foreground leading-relaxed mb-4 line-clamp-2 flex-1">{post.summary}</p>
+                      <div className="flex items-center justify-between mt-auto pt-3 border-t border-border">
+                        <div className="flex items-center gap-2 text-xs text-muted-foreground">
+                          <span className="font-medium text-foreground">{post.author}</span>
+                          <span>·</span>
+                          <span>{post.readTime}</span>
+                        </div>
+                        <span className="text-accent text-xs font-medium flex items-center gap-1">
+                          Continue Reading <ArrowRight className="w-3 h-3 group-hover:translate-x-1 transition-transform" />
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </Link>
+              </AnimatedSection>
+            ))}
           </div>
         </div>
       </section>
@@ -75,34 +161,8 @@ const Blog = () => {
         </div>
       </section>
 
-      {/* Featured Posts */}
-      <section className="section-padding bg-muted/50">
-        <div className="container-wide mx-auto">
-          <AnimatedSection>
-            <h2 className="text-2xl font-heading font-bold mb-8">Featured Articles</h2>
-          </AnimatedSection>
-          <div className="grid sm:grid-cols-2 gap-6">
-            {featuredPosts.map((post, i) => (
-              <AnimatedSection key={post.title} delay={i * 0.1}>
-                <div className="premium-card h-full hover:-translate-y-1 group cursor-pointer">
-                  <div className="flex items-center gap-2 mb-3">
-                    <span className="text-xs font-medium text-accent bg-accent/10 px-2 py-0.5 rounded-full">{post.category}</span>
-                    <span className="text-xs text-muted-foreground">{post.date}</span>
-                  </div>
-                  <h3 className="font-heading font-semibold text-lg mb-2 group-hover:text-accent transition-colors">{post.title}</h3>
-                  <p className="text-xs text-muted-foreground">{post.readTime}</p>
-                  <div className="mt-4 flex items-center text-accent text-sm font-medium">
-                    Read Article <ArrowRight className="ml-1 w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
-                  </div>
-                </div>
-              </AnimatedSection>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Newsletter */}
-      <section className="section-padding bg-background">
+      <section className="section-padding bg-muted/50">
         <div className="container-narrow mx-auto text-center">
           <AnimatedSection>
             <Mail className="w-10 h-10 text-accent mx-auto mb-4" />
