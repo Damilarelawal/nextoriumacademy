@@ -1,0 +1,137 @@
+import { useParams, Link, useNavigate } from "react-router-dom";
+import { useEffect } from "react";
+import ReactMarkdown from "react-markdown";
+import { ArrowLeft, Calendar, Clock, ArrowRight } from "lucide-react";
+import { getArticleBySlug, getRelatedArticles } from "@/data/articles";
+import ReadingProgressBar from "@/components/ReadingProgressBar";
+import ArticleTTS from "@/components/ArticleTTS";
+import ShareButtons from "@/components/ShareButtons";
+import AnimatedSection from "@/components/AnimatedSection";
+import CTASection from "@/components/CTASection";
+
+const ArticlePage = () => {
+  const { slug } = useParams<{ slug: string }>();
+  const navigate = useNavigate();
+  const article = slug ? getArticleBySlug(slug) : undefined;
+
+  useEffect(() => { window.scrollTo(0, 0); }, [slug]);
+
+  if (!article) {
+    return (
+      <main className="section-padding text-center">
+        <h1 className="text-3xl font-heading font-bold mb-4">Article Not Found</h1>
+        <p className="text-muted-foreground mb-6">The article you're looking for doesn't exist.</p>
+        <Link to="/blog" className="text-accent font-medium hover:underline">← Back to Blog</Link>
+      </main>
+    );
+  }
+
+  const related = getRelatedArticles(article);
+  const url = typeof window !== "undefined" ? window.location.href : "";
+
+  return (
+    <>
+      <ReadingProgressBar />
+      <main>
+        {/* Header image */}
+        <div className="w-full aspect-[21/9] sm:aspect-[3/1] overflow-hidden relative">
+          <img src={article.image} alt={article.title} className="w-full h-full object-cover" />
+          <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" />
+        </div>
+
+        {/* Article content */}
+        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 -mt-20 relative z-10">
+          <article className="max-w-3xl mx-auto">
+            {/* Meta */}
+            <div className="mb-6">
+              <button onClick={() => navigate("/blog")} className="text-sm text-muted-foreground hover:text-accent transition-colors flex items-center gap-1 mb-6">
+                <ArrowLeft className="w-3.5 h-3.5" /> Back to Blog
+              </button>
+              <div className="flex flex-wrap items-center gap-2 mb-4">
+                <span className="text-xs font-medium text-accent bg-accent/10 px-2.5 py-0.5 rounded-full">{article.category}</span>
+                {article.tags.map(tag => (
+                  <span key={tag} className="text-xs text-muted-foreground bg-muted px-2 py-0.5 rounded-full">{tag}</span>
+                ))}
+              </div>
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold leading-tight mb-4">{article.title}</h1>
+              <p className="text-lg text-muted-foreground leading-relaxed mb-6">{article.summary}</p>
+              <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-border">
+                <div className="flex items-center gap-3 text-sm text-muted-foreground">
+                  <div>
+                    <span className="font-semibold text-foreground block">{article.author}</span>
+                    <span className="text-xs">{article.authorRole}</span>
+                  </div>
+                  <span className="text-border">|</span>
+                  <span className="flex items-center gap-1"><Calendar className="w-3.5 h-3.5" />{article.date}</span>
+                  <span className="flex items-center gap-1"><Clock className="w-3.5 h-3.5" />{article.readTime}</span>
+                </div>
+                <ShareButtons title={article.title} url={url} />
+              </div>
+            </div>
+
+            {/* TTS Player */}
+            <div className="mb-8">
+              <ArticleTTS text={article.content} />
+            </div>
+
+            {/* Content */}
+            <div className="prose prose-lg dark:prose-invert max-w-none
+              prose-headings:font-heading prose-headings:text-foreground
+              prose-h2:text-2xl prose-h2:mt-10 prose-h2:mb-4
+              prose-h3:text-xl prose-h3:mt-8 prose-h3:mb-3
+              prose-p:text-muted-foreground prose-p:leading-[1.8]
+              prose-blockquote:border-l-accent prose-blockquote:bg-muted/50 prose-blockquote:py-3 prose-blockquote:px-6 prose-blockquote:rounded-r-xl prose-blockquote:not-italic
+              prose-strong:text-foreground
+              prose-li:text-muted-foreground
+              prose-a:text-accent prose-a:no-underline hover:prose-a:underline
+            ">
+              <ReactMarkdown>{article.content}</ReactMarkdown>
+            </div>
+
+            {/* Bottom share */}
+            <div className="flex items-center justify-between pt-8 mt-8 border-t border-border">
+              <span className="text-sm text-muted-foreground">Share this article</span>
+              <ShareButtons title={article.title} url={url} />
+            </div>
+          </article>
+        </div>
+
+        {/* Related Articles */}
+        {related.length > 0 && (
+          <section className="section-padding bg-muted/50 mt-16">
+            <div className="container-wide mx-auto">
+              <AnimatedSection>
+                <h2 className="text-2xl font-heading font-bold mb-8">Related Articles</h2>
+              </AnimatedSection>
+              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                {related.map((post, i) => (
+                  <AnimatedSection key={post.id} delay={i * 0.1}>
+                    <Link to={`/blog/${post.slug}`} className="group block h-full">
+                      <div className="premium-card p-0 overflow-hidden h-full hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex flex-col">
+                        <div className="aspect-[16/10] overflow-hidden">
+                          <img src={post.image} alt={post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                        </div>
+                        <div className="p-5 flex flex-col flex-1">
+                          <span className="text-xs font-medium text-accent mb-2">{post.category}</span>
+                          <h3 className="font-heading font-semibold text-base mb-2 group-hover:text-accent transition-colors">{post.title}</h3>
+                          <div className="flex items-center gap-2 text-xs text-muted-foreground mt-auto pt-3">
+                            <span>{post.author}</span><span>·</span><span>{post.readTime}</span>
+                          </div>
+                        </div>
+                      </div>
+                    </Link>
+                  </AnimatedSection>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {/* Newsletter CTA */}
+        <CTASection />
+      </main>
+    </>
+  );
+};
+
+export default ArticlePage;
