@@ -1,4 +1,4 @@
-import { useState, useRef, useCallback } from "react";
+import { useState, useRef, useCallback, useEffect } from "react";
 import { Play, Pause, SkipBack, SkipForward, Volume2, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
@@ -13,6 +13,13 @@ const ArticleTTS = ({ text }: ArticleTTSProps) => {
   const utteranceRef = useRef<SpeechSynthesisUtterance | null>(null);
 
   const cleanText = text.replace(/[#>*_`\[\]()]/g, "").replace(/\n{2,}/g, ". ");
+
+  // Stop TTS on unmount (navigation away)
+  useEffect(() => {
+    return () => {
+      window.speechSynthesis?.cancel();
+    };
+  }, []);
 
   const speak = useCallback(() => {
     if (!("speechSynthesis" in window)) return;
