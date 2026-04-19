@@ -2,6 +2,8 @@ import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import logo from "@/assets/nextorium-logo.png";
+import logoMark from "@/assets/nextorium-mark.png";
 
 const navLinks = [
   { label: "Home", href: "/" },
@@ -21,14 +23,9 @@ const Header = () => {
       <div className="container-wide mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 lg:h-18">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-2 shrink-0">
-            <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
-              <span className="text-primary-foreground font-heading font-bold text-sm">N</span>
-            </div>
-            <div className="flex flex-col">
-              <span className="font-heading font-bold text-foreground text-base leading-tight">Nextorium</span>
-              <span className="text-[10px] text-muted-foreground leading-tight tracking-wider uppercase">Academy Consult</span>
-            </div>
+          <Link to="/" className="flex items-center shrink-0" aria-label="Nextorium Academy Consult home">
+            <img src={logo} alt="Nextorium Academy Consult" className="hidden sm:block h-10 lg:h-11 w-auto" />
+            <img src={logoMark} alt="Nextorium" className="sm:hidden h-9 w-auto" />
           </Link>
 
           {/* Desktop Nav */}

@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import logoMark from "@/assets/nextorium-mark.png";
 
 const footerLinks = {
   "Programs": [
@@ -34,11 +35,14 @@ const Footer = () => (
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8">
         {/* Brand */}
         <div className="sm:col-span-2 lg:col-span-1">
-          <div className="flex items-center gap-2 mb-4">
-            <div className="w-8 h-8 rounded-lg bg-accent flex items-center justify-center">
-              <span className="text-accent-foreground font-heading font-bold text-sm">N</span>
+          <div className="flex items-center gap-3 mb-4">
+            <div className="w-11 h-11 rounded-xl bg-primary-foreground/10 p-1.5 flex items-center justify-center">
+              <img src={logoMark} alt="Nextorium" className="w-full h-full object-contain" />
             </div>
-            <span className="font-heading font-bold text-lg">Nextorium</span>
+            <div className="flex flex-col leading-tight">
+              <span className="font-heading font-bold text-lg">Nextorium</span>
+              <span className="text-[10px] text-primary-foreground/60 tracking-wider uppercase">Academy Consult</span>
+            </div>
           </div>
           <p className="text-primary-foreground/70 text-sm leading-relaxed mb-5">
             Guiding Minds. Shaping Futures.<br />
