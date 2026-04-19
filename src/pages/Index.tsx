@@ -9,7 +9,7 @@ import {
   ChevronRight, Lightbulb, GraduationCap, ArrowRight,
   Puzzle, Compass, Sun, Sparkles, CheckCircle2, Star
 } from "lucide-react";
-import heroImg from "@/assets/hero-students.jpg";
+import heroStudent from "@/assets/hero-student.jpg";
 import tutoringImg from "@/assets/tutoring-session.jpg";
 import codingImg from "@/assets/student-coding.jpg";
 
@@ -91,25 +91,98 @@ const Index = () => (
           </AnimatedSection>
 
           <AnimatedSection direction="right" delay={0.2}>
-            <div className="relative">
-              <img src={heroImg} alt="Diverse students studying together" width={1920} height={1080} className="rounded-2xl shadow-2xl w-full" />
-              {/* Floating cards */}
-              <motion.div animate={{ y: [0, -8, 0] }} transition={{ duration: 3, repeat: Infinity }} className="absolute -top-4 -right-4 bg-card rounded-xl p-3 shadow-lg hidden sm:flex items-center gap-2">
-                <div className="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center">
-                  <GraduationCap className="w-4 h-4 text-accent" />
+            <div className="relative pt-10 sm:pt-14 pb-6 px-4 sm:px-8">
+              {/* Decorative glow */}
+              <div className="absolute inset-x-6 top-12 bottom-6 rounded-[2rem] bg-gradient-to-br from-accent/20 via-transparent to-gold/20 blur-2xl" aria-hidden="true" />
+
+              {/* Student photo */}
+              <div className="relative rounded-[2rem] overflow-hidden shadow-2xl ring-1 ring-primary-foreground/10">
+                <img
+                  src={heroStudent}
+                  alt="Confident young student smiling, ready to learn with Nextorium"
+                  width={1024}
+                  height={1024}
+                  className="w-full h-auto object-cover aspect-square"
+                />
+              </div>
+
+              {/* Sticker: Aha! */}
+              <motion.div
+                initial={{ opacity: 0, scale: 0.6, rotate: -20 }}
+                animate={{ opacity: 1, scale: 1, rotate: -8 }}
+                transition={{ delay: 0.5, type: "spring", stiffness: 180, damping: 12 }}
+                className="absolute top-2 left-0 sm:left-2 select-none"
+              >
+                <motion.div
+                  animate={{ y: [0, -6, 0], rotate: [-8, -6, -8] }}
+                  transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+                  className="bg-card text-primary px-4 py-1.5 sm:px-5 sm:py-2 rounded-md shadow-xl border-2 border-primary"
+                  style={{ fontFamily: "var(--font-heading)" }}
+                >
+                  <span className="text-xl sm:text-3xl font-extrabold tracking-tight">Aha!</span>
+                </motion.div>
+              </motion.div>
+
+              {/* Sticker: Got it! */}
+              <motion.div
+                initial={{ opacity: 0, scale: 0.6, rotate: 20 }}
+                animate={{ opacity: 1, scale: 1, rotate: 6 }}
+                transition={{ delay: 0.75, type: "spring", stiffness: 180, damping: 12 }}
+                className="absolute top-0 right-2 sm:right-6 select-none"
+              >
+                <motion.div
+                  animate={{ y: [0, -8, 0], rotate: [6, 8, 6] }}
+                  transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut", delay: 0.3 }}
+                  className="bg-gold text-gold-foreground px-4 py-1.5 sm:px-5 sm:py-2 rounded-md shadow-xl border-2 border-gold-foreground/10"
+                  style={{ fontFamily: "var(--font-heading)" }}
+                >
+                  <span className="text-xl sm:text-3xl font-extrabold tracking-tight">Got it!</span>
+                </motion.div>
+              </motion.div>
+
+              {/* Sticker: I can do it! */}
+              <motion.div
+                initial={{ opacity: 0, scale: 0.6, rotate: 8 }}
+                animate={{ opacity: 1, scale: 1, rotate: -3 }}
+                transition={{ delay: 1, type: "spring", stiffness: 180, damping: 12 }}
+                className="absolute top-24 sm:top-28 right-0 sm:-right-2 select-none"
+              >
+                <motion.div
+                  animate={{ y: [0, -5, 0], rotate: [-3, -1, -3] }}
+                  transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 0.6 }}
+                  className="bg-primary text-primary-foreground px-4 py-2 sm:px-6 sm:py-2.5 rounded-md shadow-2xl border-2 border-accent/40"
+                  style={{ fontFamily: "var(--font-heading)" }}
+                >
+                  <span className="text-lg sm:text-2xl font-extrabold tracking-tight">I can do it!</span>
+                </motion.div>
+              </motion.div>
+
+              {/* Floating stat badge */}
+              <motion.div
+                animate={{ y: [0, 8, 0] }}
+                transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut" }}
+                className="absolute -bottom-2 left-2 sm:left-4 bg-card rounded-2xl px-3 py-2 shadow-xl flex items-center gap-2.5 border border-border"
+              >
+                <div className="w-9 h-9 rounded-full bg-accent/10 flex items-center justify-center shrink-0">
+                  <GraduationCap className="w-4.5 h-4.5 text-accent" />
                 </div>
-                <div>
-                  <p className="text-xs font-bold text-foreground">4 Countries</p>
-                  <p className="text-[10px] text-muted-foreground">Global Reach</p>
+                <div className="leading-tight">
+                  <p className="text-xs font-bold text-foreground">Top Master Tutors</p>
+                  <p className="text-[10px] text-muted-foreground">USA · UK · Canada · EU</p>
                 </div>
               </motion.div>
-              <motion.div animate={{ y: [0, 8, 0] }} transition={{ duration: 3.5, repeat: Infinity }} className="absolute -bottom-4 -left-4 bg-card rounded-xl p-3 shadow-lg hidden sm:flex items-center gap-2">
-                <div className="w-8 h-8 rounded-full bg-gold/10 flex items-center justify-center">
-                  <Star className="w-4 h-4 text-gold" />
+
+              <motion.div
+                animate={{ y: [0, -6, 0] }}
+                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: 0.4 }}
+                className="absolute bottom-10 -right-1 sm:right-2 bg-card rounded-2xl px-3 py-2 shadow-xl flex items-center gap-2.5 border border-border"
+              >
+                <div className="w-9 h-9 rounded-full bg-gold/15 flex items-center justify-center shrink-0">
+                  <Star className="w-4.5 h-4.5 text-gold fill-gold" />
                 </div>
-                <div>
-                  <p className="text-xs font-bold text-foreground">Expert Tutors</p>
-                  <p className="text-[10px] text-muted-foreground">Top Institutions</p>
+                <div className="leading-tight">
+                  <p className="text-xs font-bold text-foreground">5.0 Parent Rating</p>
+                  <p className="text-[10px] text-muted-foreground">Confidence guaranteed</p>
                 </div>
               </motion.div>
             </div>
