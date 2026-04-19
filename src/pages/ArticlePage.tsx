@@ -76,14 +76,17 @@ const ArticlePage = () => {
 
             {/* Content */}
             <div className="prose prose-lg dark:prose-invert max-w-none
-              prose-headings:font-heading prose-headings:text-foreground
-              prose-h2:text-2xl prose-h2:mt-10 prose-h2:mb-4
-              prose-h3:text-xl prose-h3:mt-8 prose-h3:mb-3
-              prose-p:text-muted-foreground prose-p:leading-[1.8]
-              prose-blockquote:border-l-accent prose-blockquote:bg-muted/50 prose-blockquote:py-3 prose-blockquote:px-6 prose-blockquote:rounded-r-xl prose-blockquote:not-italic
-              prose-strong:text-foreground
-              prose-li:text-muted-foreground
-              prose-a:text-accent prose-a:no-underline hover:prose-a:underline
+              prose-headings:font-heading prose-headings:text-foreground prose-headings:font-bold prose-headings:tracking-tight
+              prose-h2:text-3xl prose-h2:mt-14 prose-h2:mb-5 prose-h2:leading-snug
+              prose-h3:text-2xl prose-h3:mt-10 prose-h3:mb-4 prose-h3:leading-snug
+              prose-p:text-foreground/80 prose-p:leading-[1.9] prose-p:my-6 prose-p:text-[1.075rem]
+              prose-blockquote:border-l-4 prose-blockquote:border-l-accent prose-blockquote:bg-muted/40 prose-blockquote:py-4 prose-blockquote:px-6 prose-blockquote:my-8 prose-blockquote:rounded-r-xl prose-blockquote:not-italic prose-blockquote:text-foreground/90
+              prose-strong:text-foreground prose-strong:font-semibold
+              prose-ul:my-6 prose-ul:space-y-2 prose-ol:my-6 prose-ol:space-y-2
+              prose-li:text-foreground/80 prose-li:leading-[1.8] prose-li:my-1
+              prose-img:rounded-xl prose-img:my-8
+              prose-hr:my-12 prose-hr:border-border
+              prose-a:text-accent prose-a:font-medium prose-a:no-underline hover:prose-a:underline
             ">
               <ReactMarkdown>{article.content}</ReactMarkdown>
             </div>
