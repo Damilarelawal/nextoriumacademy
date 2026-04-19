@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 import heroStudent from "@/assets/hero-student.jpg";
 import tutoringImg from "@/assets/tutoring-session.jpg";
+import learningMovementImg from "@/assets/learning-movement.jpg";
 import codingImg from "@/assets/student-coding.jpg";
 
 const whatWeDo = [
@@ -196,7 +197,7 @@ const Index = () => (
       <div className="container-wide mx-auto">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <AnimatedSection direction="left">
-            <img src={tutoringImg} alt="Mentor guiding a student" className="rounded-2xl shadow-lg w-full" loading="lazy" width={800} height={600} />
+            <img src={learningMovementImg} alt="Diverse children reading books with chalkboard illustrations of a rocket and learning ideas" className="rounded-2xl shadow-lg w-full" loading="lazy" width={800} height={600} />
           </AnimatedSection>
           <AnimatedSection direction="right" delay={0.1}>
             <span className="text-accent text-sm font-semibold uppercase tracking-wider">About Us</span>
