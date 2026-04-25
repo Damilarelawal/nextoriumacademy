@@ -316,7 +316,7 @@ const Index = () => (
       <div className="container-wide mx-auto">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <AnimatedSection direction="left">
-            <img src={tutoringImg} alt="Diverse students in online tutoring session" className="rounded-2xl shadow-lg w-full" loading="lazy" width={800} height={600} />
+            <img src={tutoringImg} alt="Student wearing headphones and smiling while learning on a laptop in a classroom" className="rounded-2xl shadow-lg w-full object-cover" loading="lazy" width={800} height={600} />
           </AnimatedSection>
           <AnimatedSection direction="right" delay={0.1}>
             <span className="text-accent text-sm font-semibold uppercase tracking-wider">Our Approach</span>
