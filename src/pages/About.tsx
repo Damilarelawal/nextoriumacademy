@@ -55,7 +55,7 @@ const About = () => (
       <div className="container-wide mx-auto">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <AnimatedSection direction="left">
-            <img src={mentorImg} alt="Mentor and student in educational discussion" className="rounded-2xl shadow-lg w-full" loading="lazy" width={800} height={600} />
+            <img src={mentorImg} alt="Two students studying together outdoors with a laptop and notebook" className="rounded-2xl shadow-lg w-full object-cover" loading="lazy" width={800} height={600} />
           </AnimatedSection>
           <AnimatedSection direction="right" delay={0.1}>
             <span className="text-accent text-sm font-semibold uppercase tracking-wider">Who We Are</span>
@@ -146,7 +146,7 @@ const About = () => (
             </div>
           </AnimatedSection>
           <AnimatedSection direction="right" delay={0.1}>
-            <img src={familyImg} alt="Family celebrating academic success" className="rounded-2xl shadow-lg w-full" loading="lazy" width={800} height={600} />
+            <img src={familyImg} alt="Teacher guiding two students working on a laptop in a classroom" className="rounded-2xl shadow-lg w-full object-cover" loading="lazy" width={800} height={600} />
           </AnimatedSection>
         </div>
       </div>
