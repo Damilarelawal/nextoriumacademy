@@ -14,8 +14,8 @@ interface CTASectionProps {
 
 const CTASection = ({
   headline = "Ready to Start Your Child's Learning Journey?",
-  description = "Enroll now and get your first month free. Book a free consultation with our academic advisors today.",
-  primaryCta = "Claim First Month Free",
+  description = "Enroll now and get your first 2 weeks free. Book a free consultation with our academic advisors today.",
+  primaryCta = "Claim First 2 Weeks Free",
   primaryHref = "/contact",
   secondaryCta = "Speak With an Advisor",
   secondaryHref = "/contact",

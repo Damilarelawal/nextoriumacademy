@@ -11,7 +11,7 @@ const AnnouncementBar = () => {
       <div className="container-wide mx-auto flex items-center justify-center gap-2 flex-wrap text-center">
         <Sparkles className="w-4 h-4 text-gold shrink-0" />
         <span className="font-medium">
-          Launch Offer: Enroll now and your <strong>first month is free!</strong>
+          Launch Offer: Enroll now and your <strong>first 2 weeks are free!</strong>
         </span>
         <Link
           to="/contact"
