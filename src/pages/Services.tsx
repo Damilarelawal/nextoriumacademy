@@ -1,7 +1,7 @@
 import { useState } from "react";
 import AnimatedSection from "@/components/AnimatedSection";
 import CTASection from "@/components/CTASection";
-import { BookOpen, Target, Users, Code, Globe, Calendar, ArrowRight, CheckCircle2 } from "lucide-react";
+import { BookOpen, Target, Users, Code, Globe, Calendar, ArrowRight, CheckCircle2, Globe2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import codingImg from "@/assets/student-coding.jpg";
@@ -31,7 +31,7 @@ const Services = () => {
     usa: { label: "USA", flag: "US", exams: usaExams },
     uk: { label: "UK", flag: "GB", exams: ukExams },
     canada: { label: "Canada", flag: "CA", exams: canadaExams },
-    international: { label: "International", flag: "🌍", exams: intlExams },
+    international: { label: "International", flag: "INTL", exams: intlExams },
   };
 
   return (
@@ -146,14 +146,14 @@ const Services = () => {
                       : "bg-card text-foreground border-border hover:border-accent/50 hover:bg-accent/5"
                   }`}
                 >
-                  {region.flag.length <= 3 ? (
+                  {region.flag.length === 2 ? (
                     <img
                       src={`https://flagcdn.com/w40/${region.flag.toLowerCase()}.png`}
                       alt={region.label}
                       className="w-5 h-4 object-cover rounded-sm"
                     />
                   ) : (
-                    <span className="text-base">{region.flag}</span>
+                    <Globe2 className="w-4 h-4" aria-hidden="true" />
                   )}
                   {region.label}
                 </button>

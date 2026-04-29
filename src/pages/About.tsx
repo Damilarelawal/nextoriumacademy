@@ -2,7 +2,7 @@ import AnimatedSection from "@/components/AnimatedSection";
 import CTASection from "@/components/CTASection";
 import { Heart, Lightbulb, Globe, Award, Users, Rocket, CheckCircle2 } from "lucide-react";
 import mentorImg from "@/assets/mentorship.jpg";
-import familyImg from "@/assets/family-success.jpg";
+import familyVideo from "@/assets/family-success.mp4";
 import aboutHeroImg from "@/assets/about-hero.jpg";
 import { motion } from "framer-motion";
 
@@ -146,7 +146,16 @@ const About = () => (
             </div>
           </AnimatedSection>
           <AnimatedSection direction="right" delay={0.1}>
-            <img src={familyImg} alt="Teacher guiding two students working on a laptop in a classroom" className="rounded-2xl shadow-lg w-full max-w-md mx-auto h-[440px] lg:h-[520px] object-cover" loading="lazy" width={800} height={1200} />
+            <video
+              src={familyVideo}
+              autoPlay
+              loop
+              muted
+              playsInline
+              preload="metadata"
+              aria-label="A family enjoying learning together"
+              className="rounded-2xl shadow-lg w-full max-w-md mx-auto h-[440px] lg:h-[520px] object-cover"
+            />
           </AnimatedSection>
         </div>
       </div>
