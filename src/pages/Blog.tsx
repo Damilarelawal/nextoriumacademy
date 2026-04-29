@@ -65,6 +65,7 @@ const Blog = () => {
                         alt={post.title}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         loading="lazy"
+                        onError={(e) => { (e.currentTarget as HTMLImageElement).src = blogHeroImg; }}
                       />
                     </div>
                     <div className="p-6 sm:p-8">
@@ -112,6 +113,7 @@ const Blog = () => {
                         alt={post.title}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         loading="lazy"
+                        onError={(e) => { (e.currentTarget as HTMLImageElement).src = blogHeroImg; }}
                       />
                     </div>
                     <div className="p-5 sm:p-6 flex flex-col flex-1">
