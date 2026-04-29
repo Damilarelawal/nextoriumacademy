@@ -8,6 +8,7 @@ import ArticleTTS from "@/components/ArticleTTS";
 import ShareButtons from "@/components/ShareButtons";
 import AnimatedSection from "@/components/AnimatedSection";
 import CTASection from "@/components/CTASection";
+import blogHeroImg from "@/assets/blog-hero.jpg";
 
 const ArticlePage = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -35,7 +36,7 @@ const ArticlePage = () => {
       <main>
         {/* Header image */}
         <div className="w-full aspect-[16/9] sm:aspect-[3/1] overflow-hidden relative">
-          <img src={article.image} alt={article.title} className="w-full h-full object-cover" />
+          <img src={article.image} alt={article.title} className="w-full h-full object-cover" onError={(e) => { (e.currentTarget as HTMLImageElement).src = blogHeroImg; }} />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" />
         </div>
 
@@ -112,7 +113,7 @@ const ArticlePage = () => {
                     <Link to={`/blog/${post.slug}`} className="group block h-full">
                       <div className="premium-card p-0 overflow-hidden h-full hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex flex-col">
                         <div className="aspect-[16/10] overflow-hidden">
-                          <img src={post.image} alt={post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                          <img src={post.image} alt={post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" onError={(e) => { (e.currentTarget as HTMLImageElement).src = blogHeroImg; }} />
                         </div>
                         <div className="p-5 flex flex-col flex-1">
                           <span className="text-xs font-medium text-accent mb-2">{post.category}</span>
