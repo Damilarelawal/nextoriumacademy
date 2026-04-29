@@ -130,7 +130,7 @@ Don't overthink it. Take both practice tests, see where you score higher relativ
     readTime: "6 min read",
     category: "Test Preparation",
     tags: ["SAT", "ACT", "College Admissions", "Comparison"],
-    image: "https://images.unsplash.com/photo-1523050854058-8df90110c476?w=800&q=80",
+    image: "https://images.unsplash.com/photo-1488998427799-e3362cec87c3?w=800&q=80",
   },
   {
     id: "3",
