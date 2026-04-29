@@ -34,13 +34,13 @@ const ArticlePage = () => {
       <ReadingProgressBar />
       <main>
         {/* Header image */}
-        <div className="w-full aspect-[21/9] sm:aspect-[3/1] overflow-hidden relative">
+        <div className="w-full aspect-[16/9] sm:aspect-[3/1] overflow-hidden relative">
           <img src={article.image} alt={article.title} className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" />
         </div>
 
         {/* Article content */}
-        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 -mt-20 relative z-10">
+        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 -mt-12 sm:-mt-20 relative z-10">
           <article className="max-w-3xl mx-auto">
             {/* Meta */}
             <div className="mb-6">
@@ -75,17 +75,17 @@ const ArticlePage = () => {
             </div>
 
             {/* Content */}
-            <div className="prose prose-lg dark:prose-invert max-w-none
+            <div className="prose prose-base sm:prose-lg dark:prose-invert max-w-none
               prose-headings:font-heading prose-headings:text-foreground prose-headings:font-bold prose-headings:tracking-tight
-              prose-h2:text-3xl prose-h2:mt-14 prose-h2:mb-5 prose-h2:leading-snug
-              prose-h3:text-2xl prose-h3:mt-10 prose-h3:mb-4 prose-h3:leading-snug
-              prose-p:text-foreground/80 prose-p:leading-[1.9] prose-p:my-6 prose-p:text-[1.075rem]
-              prose-blockquote:border-l-4 prose-blockquote:border-l-accent prose-blockquote:bg-muted/40 prose-blockquote:py-4 prose-blockquote:px-6 prose-blockquote:my-8 prose-blockquote:rounded-r-xl prose-blockquote:not-italic prose-blockquote:text-foreground/90
+              prose-h2:text-2xl sm:prose-h2:text-3xl prose-h2:mt-10 sm:prose-h2:mt-14 prose-h2:mb-4 sm:prose-h2:mb-5 prose-h2:leading-snug
+              prose-h3:text-xl sm:prose-h3:text-2xl prose-h3:mt-8 sm:prose-h3:mt-10 prose-h3:mb-3 sm:prose-h3:mb-4 prose-h3:leading-snug
+              prose-p:text-foreground/80 prose-p:leading-[1.8] prose-p:my-5 sm:prose-p:my-6 prose-p:text-base sm:prose-p:text-[1.075rem]
+              prose-blockquote:border-l-4 prose-blockquote:border-l-accent prose-blockquote:bg-muted/40 prose-blockquote:py-3 sm:prose-blockquote:py-4 prose-blockquote:px-5 sm:prose-blockquote:px-6 prose-blockquote:my-6 sm:prose-blockquote:my-8 prose-blockquote:rounded-r-xl prose-blockquote:not-italic prose-blockquote:text-foreground/90
               prose-strong:text-foreground prose-strong:font-semibold
-              prose-ul:my-6 prose-ul:space-y-2 prose-ol:my-6 prose-ol:space-y-2
-              prose-li:text-foreground/80 prose-li:leading-[1.8] prose-li:my-1
-              prose-img:rounded-xl prose-img:my-8
-              prose-hr:my-12 prose-hr:border-border
+              prose-ul:my-5 sm:prose-ul:my-6 prose-ul:space-y-2 prose-ol:my-5 sm:prose-ol:my-6 prose-ol:space-y-2 prose-ul:pl-5 prose-ol:pl-5
+              prose-li:text-foreground/80 prose-li:leading-[1.8] prose-li:my-2
+              prose-img:rounded-xl prose-img:my-6 sm:prose-img:my-8
+              prose-hr:my-8 sm:prose-hr:my-12 prose-hr:border-border
               prose-a:text-accent prose-a:font-medium prose-a:no-underline hover:prose-a:underline
             ">
               <ReactMarkdown>{article.content}</ReactMarkdown>

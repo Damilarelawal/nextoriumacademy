@@ -26,7 +26,7 @@ const Blog = () => {
     <main>
       {/* Hero */}
       <section className="relative overflow-hidden" style={{ background: "var(--gradient-hero)" }}>
-        <div className="container-wide mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+        <div className="container-wide mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-20">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <AnimatedSection direction="left">
               <div className="text-primary-foreground">
@@ -41,7 +41,7 @@ const Blog = () => {
             </AnimatedSection>
             <AnimatedSection direction="right" delay={0.2}>
               <motion.div animate={{ y: [0, -6, 0] }} transition={{ duration: 4, repeat: Infinity }}>
-                <img src={blogHeroImg} alt="Students reading and learning together" className="rounded-2xl shadow-2xl w-full" width={1024} height={768} loading="lazy" />
+                <img src={blogHeroImg} alt="Insights for students, parents, and educators" className="rounded-2xl shadow-2xl w-full max-w-md mx-auto h-[280px] sm:h-[420px] lg:h-[480px] object-cover" width={1024} height={1024} loading="lazy" />
               </motion.div>
             </AnimatedSection>
           </div>

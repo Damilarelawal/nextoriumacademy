@@ -43,7 +43,7 @@ const faqs = [
   { q: "Who are Nextorium's programs designed for?", a: "Our programs serve students from primary school through high school (ages 5–18+), as well as adult learners preparing for professional exams. We support families in the USA, Canada, UK, and across Europe." },
   { q: "Are sessions online or in-person?", a: "All our tutoring and mentorship sessions are delivered online, making quality education accessible from anywhere in the world. All you need is a computer and internet connection." },
   { q: "Which exams do you offer preparation for?", a: "We cover a wide range including SAT, ACT, PSAT, AP, GED (USA); GCSE, A-Levels, 11+, 13+, IELTS (UK); SSAT, CAEL, CELPIP (Canada); WAEC, NECO, JAMB, TOEFL, GMAT, and IB programs." },
-  { q: "How does the first month free offer work?", a: "New enrollees receive their first month of tutoring completely free. Simply book a consultation, get your personalized plan, and your first month is on us — no strings attached!" },
+  { q: "How does the first 2 weeks free offer work?", a: "New enrollees receive their first 2 weeks of tutoring completely free. Simply book a consultation, get your personalized plan, and your first 2 weeks are on us — no strings attached!" },
   { q: "How do I book a consultation?", a: "Visit our Contact page and fill out the inquiry form, or click any 'Book a Free Consultation' button across the site. An advisor will reach out within 24 hours." },
   { q: "Do you offer coding, web development, or Web3 courses?", a: "Yes! Our Future Skills track includes coding for kids and teens, web development fundamentals, and introductory Web3/DeFi education presented as future technology literacy." },
 ];
@@ -66,7 +66,7 @@ const Index = () => (
           <AnimatedSection direction="left">
             <div className="text-primary-foreground">
               <div className="inline-flex items-center gap-2 bg-accent/20 text-accent rounded-full px-4 py-1.5 text-sm font-medium mb-6">
-                <Sparkles className="w-4 h-4" /> Launch Offer: First Month Free
+                <Sparkles className="w-4 h-4" /> Launch Offer: First 2 Weeks Free
               </div>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-heading font-bold leading-[1.1] mb-6 text-balance">
                 Building the Next Generation of Thinkers, Leaders & Innovators
@@ -197,7 +197,7 @@ const Index = () => (
       <div className="container-wide mx-auto">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <AnimatedSection direction="left">
-            <img src={learningMovementImg} alt="Diverse children reading books with chalkboard illustrations of a rocket and learning ideas" className="rounded-2xl shadow-lg w-full max-w-lg mx-auto h-[420px] lg:h-[480px] object-cover" loading="lazy" width={1500} height={1371} />
+            <img src={learningMovementImg} alt="Diverse children reading books with chalkboard illustrations of a rocket and learning ideas" className="rounded-2xl shadow-lg w-full max-w-lg mx-auto h-[300px] sm:h-[420px] lg:h-[480px] object-cover" loading="lazy" width={1500} height={1371} />
           </AnimatedSection>
           <AnimatedSection direction="right" delay={0.1}>
             <span className="text-accent text-sm font-semibold uppercase tracking-wider">About Us</span>
@@ -316,7 +316,7 @@ const Index = () => (
       <div className="container-wide mx-auto">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <AnimatedSection direction="left">
-            <img src={tutoringImg} alt="Student wearing headphones and smiling while learning on a laptop in a classroom" className="rounded-2xl shadow-lg w-full max-w-lg mx-auto h-[420px] lg:h-[480px] object-cover" loading="lazy" width={1024} height={683} />
+            <img src={tutoringImg} alt="Student wearing headphones and smiling while learning on a laptop in a classroom" className="rounded-2xl shadow-lg w-full max-w-lg mx-auto h-[300px] sm:h-[420px] lg:h-[480px] object-cover" loading="lazy" width={1024} height={683} />
           </AnimatedSection>
           <AnimatedSection direction="right" delay={0.1}>
             <span className="text-accent text-sm font-semibold uppercase tracking-wider">Our Approach</span>
