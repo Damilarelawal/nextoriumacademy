@@ -197,7 +197,7 @@ const Index = () => (
       <div className="container-wide mx-auto">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <AnimatedSection direction="left">
-            <img src={learningMovementImg} alt="Diverse children reading books with chalkboard illustrations of a rocket and learning ideas" className="rounded-2xl shadow-lg w-full max-w-lg mx-auto h-[420px] lg:h-[480px] object-cover" loading="lazy" width={1500} height={1371} />
+            <img src={learningMovementImg} alt="Diverse children reading books with chalkboard illustrations of a rocket and learning ideas" className="rounded-2xl shadow-lg w-full max-w-lg mx-auto h-[300px] sm:h-[420px] lg:h-[480px] object-cover" loading="lazy" width={1500} height={1371} />
           </AnimatedSection>
           <AnimatedSection direction="right" delay={0.1}>
             <span className="text-accent text-sm font-semibold uppercase tracking-wider">About Us</span>
@@ -316,7 +316,7 @@ const Index = () => (
       <div className="container-wide mx-auto">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <AnimatedSection direction="left">
-            <img src={tutoringImg} alt="Student wearing headphones and smiling while learning on a laptop in a classroom" className="rounded-2xl shadow-lg w-full max-w-lg mx-auto h-[420px] lg:h-[480px] object-cover" loading="lazy" width={1024} height={683} />
+            <img src={tutoringImg} alt="Student wearing headphones and smiling while learning on a laptop in a classroom" className="rounded-2xl shadow-lg w-full max-w-lg mx-auto h-[300px] sm:h-[420px] lg:h-[480px] object-cover" loading="lazy" width={1024} height={683} />
           </AnimatedSection>
           <AnimatedSection direction="right" delay={0.1}>
             <span className="text-accent text-sm font-semibold uppercase tracking-wider">Our Approach</span>

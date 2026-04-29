@@ -43,7 +43,7 @@ const About = () => (
           </AnimatedSection>
           <AnimatedSection direction="right" delay={0.2}>
             <motion.div animate={{ y: [0, -6, 0] }} transition={{ duration: 4, repeat: Infinity }} className="mx-auto max-w-md lg:max-w-lg">
-                <img src={aboutHeroImg} alt="Young student learning with a laptop and alphabet flashcards at home" className="rounded-2xl shadow-2xl w-full h-[480px] lg:h-[560px] object-cover" width={1024} height={1536} />
+                <img src={aboutHeroImg} alt="Young student learning with a laptop and alphabet flashcards at home" className="rounded-2xl shadow-2xl w-full h-[340px] sm:h-[480px] lg:h-[560px] object-cover" width={1024} height={1536} />
             </motion.div>
           </AnimatedSection>
         </div>
@@ -55,7 +55,7 @@ const About = () => (
       <div className="container-wide mx-auto">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <AnimatedSection direction="left">
-            <img src={mentorImg} alt="Two students studying together outdoors with a laptop and notebook" className="rounded-2xl shadow-lg w-full max-w-md mx-auto h-[440px] lg:h-[520px] object-cover" loading="lazy" width={800} height={1200} />
+            <img src={mentorImg} alt="Two students studying together outdoors with a laptop and notebook" className="rounded-2xl shadow-lg w-full max-w-md mx-auto h-[320px] sm:h-[440px] lg:h-[520px] object-cover" loading="lazy" width={800} height={1200} />
           </AnimatedSection>
           <AnimatedSection direction="right" delay={0.1}>
             <span className="text-accent text-sm font-semibold uppercase tracking-wider">Who We Are</span>
@@ -154,7 +154,7 @@ const About = () => (
               playsInline
               preload="metadata"
               aria-label="A family enjoying learning together"
-              className="rounded-2xl shadow-lg w-full max-w-md mx-auto h-[440px] lg:h-[520px] object-cover"
+              className="rounded-2xl shadow-lg w-full max-w-md mx-auto h-[320px] sm:h-[440px] lg:h-[520px] object-cover"
             />
           </AnimatedSection>
         </div>
