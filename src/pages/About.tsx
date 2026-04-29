@@ -21,7 +21,7 @@ const whyFamilies = [
   "Regular progress updates and parent communication",
   "Culturally responsive, globally aware approach",
   "Future-ready skills beyond the school curriculum",
-  "First month free for new enrollments",
+  "First 2 weeks free for new enrollments",
 ];
 
 const About = () => (

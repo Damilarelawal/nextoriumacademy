@@ -48,7 +48,7 @@ const Header = () => {
           {/* Desktop CTA */}
           <div className="hidden lg:flex items-center gap-3">
             <span className="text-xs font-bold text-gold bg-gold/10 px-3 py-1.5 rounded-full">
-              First Month Free
+              First 2 Weeks Free
             </span>
             <Button asChild size="sm" className="bg-accent text-accent-foreground hover:bg-accent/90 rounded-full px-5">
               <Link to="/contact">Book a Free Consultation</Link>
@@ -82,7 +82,7 @@ const Header = () => {
             ))}
             <div className="pt-3 space-y-2 border-t border-border mt-2">
               <div className="text-center text-xs font-bold text-gold bg-gold/10 px-3 py-2 rounded-full">
-                🎉 Launch Offer: First Month Free
+                🎉 Launch Offer: First 2 Weeks Free
               </div>
               <Button asChild className="w-full bg-accent text-accent-foreground hover:bg-accent/90 rounded-full">
                 <Link to="/contact" onClick={() => setMobileOpen(false)}>Book a Free Consultation</Link>
