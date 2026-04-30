@@ -43,7 +43,7 @@ const About = () => (
           </AnimatedSection>
           <AnimatedSection direction="right" delay={0.2}>
             <motion.div animate={{ y: [0, -6, 0] }} transition={{ duration: 4, repeat: Infinity }} className="mx-auto max-w-md lg:max-w-lg">
-                <img src={aboutHeroImg} alt="Young student learning with a laptop and alphabet flashcards at home" className="rounded-2xl shadow-2xl w-full h-[340px] sm:h-[480px] lg:h-[560px] object-cover" width={1024} height={1536} />
+                <img src={aboutHeroImg} alt="Young student learning with a laptop and alphabet flashcards at home" className="rounded-2xl shadow-2xl w-full h-[340px] sm:h-[480px] lg:h-[560px] object-cover" width={1024} height={1536} loading="eager" fetchPriority="high" decoding="async" />
             </motion.div>
           </AnimatedSection>
         </div>
