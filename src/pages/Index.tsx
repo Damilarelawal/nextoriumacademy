@@ -104,6 +104,9 @@ const Index = () => (
                   width={1024}
                   height={1024}
                   className="w-full h-auto object-cover aspect-square"
+                  loading="eager"
+                  fetchPriority="high"
+                  decoding="async"
                 />
               </div>
 
