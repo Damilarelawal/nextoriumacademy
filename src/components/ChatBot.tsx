@@ -140,7 +140,7 @@ const ChatBot = () => {
                   <p className="text-[10px] text-primary-foreground/60">Always here to help</p>
                 </div>
               </div>
-              <button onClick={() => setIsOpen(false)} className="p-1 hover:opacity-70">
+              <button onClick={() => setIsOpen(false)} aria-label="Close" className="p-1 hover:opacity-70">
                 <X className="w-4 h-4" />
               </button>
             </div>
@@ -203,6 +203,7 @@ const ChatBot = () => {
               <Button
                 size="sm"
                 onClick={() => sendMessage(input)}
+                aria-label="Send message"
                 className="rounded-full bg-accent text-accent-foreground hover:bg-accent/90 w-9 h-9 p-0"
               >
                 <Send className="w-4 h-4" />

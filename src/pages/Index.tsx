@@ -69,7 +69,7 @@ const Index = () => (
                 <Sparkles className="w-4 h-4" /> Launch Offer: First 2 Weeks Free
               </div>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-heading font-bold leading-[1.1] mb-6 text-balance">
-                Building the Next Generation of Thinkers, Leaders & Innovators
+                Personalized Online Tutoring and Global Mentorship
               </h1>
               <p className="text-lg sm:text-xl text-primary-foreground/80 leading-relaxed mb-8 max-w-xl">
                 Personalized tutoring, global mentorship, international exam prep, and future-ready skills — empowering students across the USA, Canada, UK & Europe.

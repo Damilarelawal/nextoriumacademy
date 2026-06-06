@@ -33,7 +33,7 @@ const Contact = () => {
             <div className="max-w-3xl text-primary-foreground">
               <span className="text-accent text-sm font-semibold uppercase tracking-wider">Contact Us</span>
               <h1 className="text-4xl sm:text-5xl font-heading font-bold mt-2 mb-6 leading-[1.1]">
-                Let's Start the Conversation
+                Contact Us — Book a Free Consultation
               </h1>
               <p className="text-lg text-primary-foreground/80 leading-relaxed max-w-2xl">
                 Book your free consultation, ask a question, or learn more about our programs. We'd love to hear from you.
@@ -75,6 +75,7 @@ const Contact = () => {
                     required
                     type="text"
                     placeholder="Full Name *"
+                    aria-label="Full Name"
                     value={form.name}
                     onChange={(e) => setForm({ ...form, name: e.target.value })}
                     className="w-full rounded-xl px-4 py-3 border border-border bg-card text-sm outline-none focus:ring-2 focus:ring-accent/30"
@@ -83,6 +84,7 @@ const Contact = () => {
                     required
                     type="email"
                     placeholder="Email Address *"
+                    aria-label="Email Address"
                     value={form.email}
                     onChange={(e) => setForm({ ...form, email: e.target.value })}
                     className="w-full rounded-xl px-4 py-3 border border-border bg-card text-sm outline-none focus:ring-2 focus:ring-accent/30"
@@ -92,12 +94,14 @@ const Contact = () => {
                   <input
                     type="tel"
                     placeholder="Phone (Optional)"
+                    aria-label="Phone Number"
                     value={form.phone}
                     onChange={(e) => setForm({ ...form, phone: e.target.value })}
                     className="w-full rounded-xl px-4 py-3 border border-border bg-card text-sm outline-none focus:ring-2 focus:ring-accent/30"
                   />
                   <select
                     required
+                    aria-label="Inquiry Type"
                     value={form.type}
                     onChange={(e) => setForm({ ...form, type: e.target.value })}
                     className="w-full rounded-xl px-4 py-3 border border-border bg-card text-sm outline-none focus:ring-2 focus:ring-accent/30"
@@ -112,6 +116,7 @@ const Contact = () => {
                   required
                   rows={5}
                   placeholder="Your Message *"
+                  aria-label="Your Message"
                   value={form.message}
                   onChange={(e) => setForm({ ...form, message: e.target.value })}
                   className="w-full rounded-xl px-4 py-3 border border-border bg-card text-sm outline-none focus:ring-2 focus:ring-accent/30 resize-none"
