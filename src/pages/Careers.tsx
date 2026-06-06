@@ -43,7 +43,7 @@ const Careers = () => {
             <div className="max-w-3xl text-primary-foreground">
               <span className="text-accent text-sm font-semibold uppercase tracking-wider">Careers</span>
               <h1 className="text-4xl sm:text-5xl font-heading font-bold mt-2 mb-6 leading-[1.1]">
-                Shape the Future of Education
+                Careers at Nextorium — Join Our Team
               </h1>
               <p className="text-lg text-primary-foreground/80 leading-relaxed max-w-2xl">
                 Join a team of passionate educators, mentors, and innovators dedicated to empowering students across the globe.
