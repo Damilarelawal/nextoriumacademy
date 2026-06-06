@@ -7,9 +7,10 @@ import { useToast } from "@/hooks/use-toast";
 
 const contactInfo = [
   { icon: Mail, title: "Email Us", value: "nextoriumacademy@gmail.com", href: "mailto:nextoriumacademy@gmail.com" },
-  { icon: Phone, title: "WhatsApp", value: "Contact via WhatsApp", href: "https://wa.me/" },
+  { icon: Phone, title: "WhatsApp (Nigeria)", value: "+234 704 950 4465", href: "https://wa.me/2347049504465" },
+  { icon: Smartphone, title: "USA Contact", value: "+1 (To be updated)", href: "" },
   { icon: Clock, title: "Hours", value: "Mon–Sat: 24 hours | Sun: Closed", href: "" },
-  { icon: MapPin, title: "Locations", value: "USA • Canada • UK • Europe", href: "" },
+  { icon: MapPin, title: "Locations", value: "USA • Canada • UK • Europe • Nigeria", href: "" },
 ];
 
 const inquiryTypes = ["General Inquiry", "Enrollment", "Academic Tutoring", "Test Preparation", "Mentorship", "Future Skills / Coding", "Partnerships", "Other"];
