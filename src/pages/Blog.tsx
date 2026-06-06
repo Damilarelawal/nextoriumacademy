@@ -174,6 +174,7 @@ const Blog = () => {
               <input
                 type="email"
                 placeholder="Your email address"
+                aria-label="Your email address"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 className="flex-1 rounded-full px-5 py-3 border border-border bg-card text-sm outline-none focus:ring-2 focus:ring-accent/30"
