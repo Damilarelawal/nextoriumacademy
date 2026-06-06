@@ -101,6 +101,7 @@ const Contact = () => {
                   />
                   <select
                     required
+                    aria-label="Inquiry Type"
                     value={form.type}
                     onChange={(e) => setForm({ ...form, type: e.target.value })}
                     className="w-full rounded-xl px-4 py-3 border border-border bg-card text-sm outline-none focus:ring-2 focus:ring-accent/30"
