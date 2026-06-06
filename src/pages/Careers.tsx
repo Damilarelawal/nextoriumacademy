@@ -120,7 +120,7 @@ const Careers = () => {
                 </select>
                 <input type="text" placeholder="Years of Experience" aria-label="Years of Experience" value={form.experience} onChange={(e) => setForm({ ...form, experience: e.target.value })} className="w-full rounded-xl px-4 py-3 border border-border bg-card text-sm outline-none focus:ring-2 focus:ring-accent/30" />
               </div>
-              <textarea required rows={5} placeholder="Tell us about yourself and your teaching philosophy *" value={form.message} onChange={(e) => setForm({ ...form, message: e.target.value })} className="w-full rounded-xl px-4 py-3 border border-border bg-card text-sm outline-none focus:ring-2 focus:ring-accent/30 resize-none" />
+              <textarea required rows={5} placeholder="Tell us about yourself and your teaching philosophy *" aria-label="Tell us about yourself and your teaching philosophy" value={form.message} onChange={(e) => setForm({ ...form, message: e.target.value })} className="w-full rounded-xl px-4 py-3 border border-border bg-card text-sm outline-none focus:ring-2 focus:ring-accent/30 resize-none" />
               <Button type="submit" size="lg" className="w-full bg-accent text-accent-foreground hover:bg-accent/90 rounded-full text-base">
                 Submit Application <Send className="ml-2 w-4 h-4" />
               </Button>
