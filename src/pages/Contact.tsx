@@ -33,7 +33,7 @@ const Contact = () => {
             <div className="max-w-3xl text-primary-foreground">
               <span className="text-accent text-sm font-semibold uppercase tracking-wider">Contact Us</span>
               <h1 className="text-4xl sm:text-5xl font-heading font-bold mt-2 mb-6 leading-[1.1]">
-                Let's Start the Conversation
+                Contact Us — Book a Free Consultation
               </h1>
               <p className="text-lg text-primary-foreground/80 leading-relaxed max-w-2xl">
                 Book your free consultation, ask a question, or learn more about our programs. We'd love to hear from you.
