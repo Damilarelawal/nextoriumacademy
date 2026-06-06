@@ -75,6 +75,7 @@ const Contact = () => {
                     required
                     type="text"
                     placeholder="Full Name *"
+                    aria-label="Full Name"
                     value={form.name}
                     onChange={(e) => setForm({ ...form, name: e.target.value })}
                     className="w-full rounded-xl px-4 py-3 border border-border bg-card text-sm outline-none focus:ring-2 focus:ring-accent/30"
