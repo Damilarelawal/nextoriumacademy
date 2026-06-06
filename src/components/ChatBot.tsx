@@ -203,6 +203,7 @@ const ChatBot = () => {
               <Button
                 size="sm"
                 onClick={() => sendMessage(input)}
+                aria-label="Send message"
                 className="rounded-full bg-accent text-accent-foreground hover:bg-accent/90 w-9 h-9 p-0"
               >
                 <Send className="w-4 h-4" />
