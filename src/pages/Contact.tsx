@@ -116,6 +116,7 @@ const Contact = () => {
                   required
                   rows={5}
                   placeholder="Your Message *"
+                  aria-label="Your Message"
                   value={form.message}
                   onChange={(e) => setForm({ ...form, message: e.target.value })}
                   className="w-full rounded-xl px-4 py-3 border border-border bg-card text-sm outline-none focus:ring-2 focus:ring-accent/30 resize-none"
