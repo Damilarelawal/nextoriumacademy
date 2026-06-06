@@ -94,6 +94,7 @@ const Contact = () => {
                   <input
                     type="tel"
                     placeholder="Phone (Optional)"
+                    aria-label="Phone Number"
                     value={form.phone}
                     onChange={(e) => setForm({ ...form, phone: e.target.value })}
                     className="w-full rounded-xl px-4 py-3 border border-border bg-card text-sm outline-none focus:ring-2 focus:ring-accent/30"
