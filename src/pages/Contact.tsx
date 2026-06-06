@@ -45,7 +45,7 @@ const Contact = () => {
 
       <section className="section-padding bg-background">
         <div className="container-wide mx-auto">
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-16">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-5 mb-16">
             {contactInfo.map((c, i) => (
               <AnimatedSection key={c.title} delay={i * 0.08}>
                 <div className="premium-card text-center h-full">
