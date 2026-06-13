@@ -38,6 +38,11 @@ const Careers = () => {
 
   return (
     <main>
+      <Helmet>
+        <title>Careers — Nextorium Academy</title>
+        <meta name="description" content="Join the Nextorium team. Explore tutoring, mentorship, and content development roles with a global online education leader." />
+        <link rel="canonical" href="https://nextorium-future-spark.lovable.app/careers" />
+      </Helmet>
       <section className="relative overflow-hidden" style={{ background: "var(--gradient-hero)" }}>
         <div className="container-wide mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
           <AnimatedSection>

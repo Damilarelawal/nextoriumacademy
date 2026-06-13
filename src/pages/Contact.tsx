@@ -28,6 +28,11 @@ const Contact = () => {
 
   return (
     <main>
+      <Helmet>
+        <title>Contact — Nextorium Academy</title>
+        <meta name="description" content="Book a free consultation, ask a question, or learn more about Nextorium Academy's tutoring and mentorship programs." />
+        <link rel="canonical" href="https://nextorium-future-spark.lovable.app/contact" />
+      </Helmet>
       <section className="relative overflow-hidden" style={{ background: "var(--gradient-hero)" }}>
         <div className="container-wide mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
           <AnimatedSection>

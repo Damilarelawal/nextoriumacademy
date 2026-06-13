@@ -60,6 +60,11 @@ const serviceCards = [
 
 const Index = () => (
   <main>
+    <Helmet>
+      <title>Nextorium Academy | Global Tutoring &amp; Mentorship</title>
+      <meta name="description" content="Personalized tutoring, mentorship, test prep &amp; future-ready skills for students across the USA, Canada, UK &amp; Europe. First 2 weeks free!" />
+      <link rel="canonical" href="https://nextorium-future-spark.lovable.app/" />
+    </Helmet>
     {/* Hero */}
     <section className="relative overflow-hidden" style={{ background: "var(--gradient-hero)" }}>
       <div className="container-wide mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-28">
