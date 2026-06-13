@@ -411,6 +411,148 @@ A supportive home environment doesn't require expensive tools or perfect conditi
     tags: ["Parenting", "Home Learning", "Study Environment", "Education"],
     image: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80",
   },
+  {
+    id: "online-tutoring-guide-2025",
+    slug: "how-to-choose-online-tutor",
+    title: "How to Evaluate and Choose the Best Online Tutoring Service for Your Child in 2025",
+    summary: "A parent's checklist for evaluating online tutoring services in 2025 — from tutor vetting and curriculum flexibility to progress tracking, safety, and value for money.",
+    content: `## Why Choosing the Right Online Tutor Matters More Than Ever
+
+Online tutoring has exploded over the past five years. Parents now face dozens of options — from large marketplaces like Varsity Tutors and Wyzant, to franchise-style providers like Mathnasium and Kumon, to boutique academies like Nextorium. The quality gap between them is huge, and the wrong choice can cost months of progress and thousands of dollars.
+
+This guide walks through the exact criteria experienced educators use to evaluate an online tutoring service, so you can confidently pick one that actually moves the needle for your child.
+
+## The 8-Point Checklist for Evaluating an Online Tutoring Service
+
+Use this list as a scorecard. A trustworthy provider should pass at least 7 of the 8.
+
+### 1. Tutor Vetting and Qualifications
+
+The single biggest predictor of tutoring quality is *who* sits across the screen from your child. Ask:
+
+- What is the tutor's academic background and teaching experience?
+- Are tutors interviewed, demo-taught, and reference-checked before hiring?
+- Are they trained on the specific curriculum (e.g. Digital SAT, IGCSE, AP, WAEC) — or just generally "good at the subject"?
+- Is there a background-check process for working with minors?
+
+> A reputable service should be able to share a tutor's profile, qualifications, and a short intro video before your first session.
+
+### 2. Personalization and Curriculum Flexibility
+
+Avoid services that force every student into the same workbook. Look for:
+
+- A proper diagnostic assessment at the start
+- A learning plan tailored to your child's exam board, school curriculum, and goals
+- Flexibility to switch focus (e.g. from algebra revision to SAT prep) without restarting
+- Support for multiple curricula — UK GCSE/A-Level, US SAT/AP, IB, WAEC, and more
+
+### 3. Student Progress Tracking
+
+You should never have to guess whether tutoring is working. Strong providers offer:
+
+- Session-by-session notes shared with parents
+- Monthly or termly progress reports with measurable benchmarks
+- Practice-test scores tracked over time
+- A clear point-of-contact (academic coordinator or mentor) you can email anytime
+
+### 4. Teaching Platform and Technology
+
+The tools matter. A good platform includes:
+
+- An interactive whiteboard with math notation, diagrams, and code editors
+- Session recordings your child can rewatch
+- Screen-sharing for past papers and digital exam practice
+- Low-bandwidth options for students in regions with patchy internet
+
+### 5. Schedule Flexibility and Time-Zone Coverage
+
+Online tutoring's biggest advantage is convenience — make sure the provider delivers on it:
+
+- Tutors available across multiple time zones (US, UK, West Africa, Middle East, Asia)
+- Easy rescheduling without losing credits
+- Both 1-on-1 and small-group options if budget is a concern
+
+### 6. Pricing Transparency and Value
+
+Watch out for hidden fees, unused-credit traps, and aggressive sales calls. Look for:
+
+- Clear hourly or package pricing on the website
+- A free consultation or trial session before you commit
+- No long lock-in contracts
+- Discounts or bursaries for siblings, scholarship students, or longer commitments
+
+At Nextorium, for example, the **First Month Free** offer lets families experience the full program before paying anything.
+
+### 7. Safeguarding and Child Safety
+
+Online learning happens in your child's bedroom or living room — safety can't be an afterthought. Required standards:
+
+- All sessions recorded and reviewable by parents
+- Tutors trained in safeguarding and code-of-conduct protocols
+- A clear escalation path for any concern
+- Parental access to the lesson dashboard
+
+### 8. Beyond Academics — Mentorship and Future Skills
+
+The best providers don't just push grades up; they build the whole student. Bonus points if the service offers:
+
+- Mentorship from older students or industry professionals
+- Coding, AI literacy, public speaking, or other future-skills courses
+- University application guidance (Common App, UCAS, scholarships)
+- A community of motivated peers from around the world
+
+## How the Major Providers Stack Up
+
+Here's a quick, honest comparison of the categories you'll come across:
+
+- **Large marketplaces (Varsity Tutors, Wyzant, Preply):** Massive tutor pool, variable quality, you do most of the vetting yourself. Good for one-off help, weaker for sustained progress.
+- **Franchise centers (Mathnasium, Kumon, Sylvan):** Structured curricula, but often inflexible, single-subject focused, and priced by location rather than outcome.
+- **Boutique academies (like Nextorium):** Smaller tutor rosters, hand-picked educators, multi-curriculum support, integrated mentorship and future-skills programs. Best fit for families who want long-term partnership rather than a transactional booking.
+
+## Red Flags to Walk Away From
+
+- No diagnostic before recommending a package
+- Vague answers about tutor qualifications
+- Pressure to buy large prepaid bundles on the first call
+- No way to switch tutors if the fit isn't right
+- No progress reports or parental visibility
+- "Guaranteed" score improvements (no ethical provider promises this)
+
+## Questions to Ask on Your Discovery Call
+
+Bring this list to any consultation:
+
+1. How do you assess my child before assigning a tutor?
+2. Who specifically would teach my child, and can I see their profile?
+3. How do you measure and report progress?
+4. What happens if my child doesn't connect with the tutor?
+5. What's your cancellation and refund policy?
+6. Do you support [insert your curriculum: GCSE / SAT / IB / WAEC / AP]?
+7. Are sessions recorded and accessible to parents?
+8. Is there a free trial or first-month-free option?
+
+## The Nextorium Approach
+
+Nextorium was built specifically to address the gaps in the online tutoring market — generic curricula, unverified tutors, and zero mentorship. Every Nextorium student gets:
+
+- A diagnostic-led personal learning plan
+- A hand-picked tutor matched to curriculum *and* personality
+- Monthly progress reports and a dedicated academic mentor
+- Access to coding, AI, and future-skills programs as part of the package
+- The first month completely free, so families can evaluate fit risk-free
+
+## Your Next Step
+
+Choosing an online tutor is one of the most consequential decisions you'll make for your child's academic year. Use the 8-point checklist above on every provider you shortlist — and if Nextorium passes the test, book a free consultation and try the first month on us.`,
+    author: "Amara Diallo",
+    authorRole: "Mentorship Director",
+    date: "Jun 13, 2026",
+    readTime: "9 min read",
+    category: "Parenting",
+    tags: ["Parenting", "Online Tutoring", "How to Choose", "Education"],
+    image: "https://images.unsplash.com/photo-1577896851231-70ef18881754?w=1200&q=80",
+    featured: true,
+  },
 ];
 
 export const getArticleBySlug = (slug: string) => articles.find(a => a.slug === slug);
