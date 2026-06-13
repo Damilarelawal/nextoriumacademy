@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Helmet } from "react-helmet-async";
 import AnimatedSection from "@/components/AnimatedSection";
 import CTASection from "@/components/CTASection";
 import { BookOpen, Target, Users, Code, Globe, Calendar, ArrowRight, CheckCircle2, Globe2 } from "lucide-react";
@@ -36,6 +37,11 @@ const Services = () => {
 
   return (
     <main>
+      <Helmet>
+        <title>Services — Nextorium Academy</title>
+        <meta name="description" content="Comprehensive academic tutoring, test prep, mentorship, future skills, and outreach programs for students worldwide." />
+        <link rel="canonical" href="https://nextorium-future-spark.lovable.app/services" />
+      </Helmet>
       {/* Hero */}
       <section className="relative overflow-hidden" style={{ background: "var(--gradient-hero)" }}>
         <div className="container-wide mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">

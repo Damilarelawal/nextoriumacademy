@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 import AnimatedSection from "@/components/AnimatedSection";
 import CTASection from "@/components/CTASection";
 import { BookOpen, Target, Users, Heart, Code, Globe, ArrowRight, Mail, Clock, Calendar } from "lucide-react";
@@ -24,6 +25,11 @@ const Blog = () => {
 
   return (
     <main>
+      <Helmet>
+        <title>Blog &amp; Resources — Nextorium</title>
+        <meta name="description" content="Expert advice, study strategies, and inspiring stories for students, parents, and educators from Nextorium Academy." />
+        <link rel="canonical" href="https://nextorium-future-spark.lovable.app/blog" />
+      </Helmet>
       {/* Hero */}
       <section className="relative overflow-hidden" style={{ background: "var(--gradient-hero)" }}>
         <div className="container-wide mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-20">
