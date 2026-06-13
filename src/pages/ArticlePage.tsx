@@ -33,6 +33,11 @@ const ArticlePage = () => {
 
   return (
     <>
+      <Helmet>
+        <title>{article ? article.title : "Article Not Found — Nextorium"}</title>
+        <meta name="description" content={article ? article.summary : "The article you're looking for doesn't exist."} />
+        <link rel="canonical" href={article ? `https://nextorium-future-spark.lovable.app/blog/${article.slug}` : "https://nextorium-future-spark.lovable.app/blog"} />
+      </Helmet>
       <ReadingProgressBar />
       <main>
         {/* Header image */}
