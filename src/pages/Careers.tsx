@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Helmet } from "react-helmet-async";
 import AnimatedSection from "@/components/AnimatedSection";
 import CTASection from "@/components/CTASection";
 import { Heart, Globe, Lightbulb, Users, BookOpen, Send, Award, Clock, TrendingUp } from "lucide-react";

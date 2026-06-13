@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 import AnimatedSection from "@/components/AnimatedSection";
 import CTASection from "@/components/CTASection";
 import { BookOpen, Target, Users, Heart, Code, Globe, ArrowRight, Mail, Clock, Calendar } from "lucide-react";

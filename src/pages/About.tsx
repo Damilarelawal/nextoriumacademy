@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 import AnimatedSection from "@/components/AnimatedSection";
 import CTASection from "@/components/CTASection";
 import { Heart, Lightbulb, Globe, Award, Users, Rocket, CheckCircle2 } from "lucide-react";
