@@ -60,7 +60,7 @@ const Contact = () => {
                   </div>
                   <h3 className="font-heading font-semibold text-sm mb-1">{c.title}</h3>
                   {c.href ? (
-                    <a href={c.href} className="text-sm text-accent hover:underline">{c.value}</a>
+                    <a href={c.href} className="text-sm text-accent hover:underline break-all">{c.value}</a>
                   ) : (
                     <p className="text-sm text-muted-foreground">{c.value}</p>
                   )}
