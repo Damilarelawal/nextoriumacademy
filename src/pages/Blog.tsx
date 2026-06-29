@@ -47,7 +47,7 @@ const Blog = () => {
             </AnimatedSection>
             <AnimatedSection direction="right" delay={0.2}>
               <motion.div animate={{ y: [0, -6, 0] }} transition={{ duration: 4, repeat: Infinity }}>
-                <img src={blogHeroImg} alt="Insights for students, parents, and educators" className="rounded-2xl shadow-2xl w-full max-w-md mx-auto h-[280px] sm:h-[420px] lg:h-[480px] object-cover" width={1024} height={1024} loading="eager" fetchpriority="high" decoding="async" />
+                <img src={blogHeroImg} alt="Insights for students, parents, and educators" className="rounded-2xl shadow-2xl w-full max-w-md mx-auto h-[280px] sm:h-[420px] lg:h-[480px] object-cover" width={1024} height={1024} loading="eager" fetchPriority="high" decoding="async" />
               </motion.div>
             </AnimatedSection>
           </div>
