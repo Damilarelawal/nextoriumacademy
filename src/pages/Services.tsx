@@ -59,7 +59,7 @@ const Services = () => {
             </AnimatedSection>
             <AnimatedSection direction="right" delay={0.2}>
               <motion.div animate={{ y: [0, -6, 0] }} transition={{ duration: 4, repeat: Infinity }}>
-                <img src={servicesHeroImg} alt="Students learning together" className="rounded-2xl shadow-2xl w-full" width={1024} height={768} loading="eager" fetchpriority="high" decoding="async" />
+                <img src={servicesHeroImg} alt="Students learning together" className="rounded-2xl shadow-2xl w-full" width={1024} height={768} loading="eager" fetchPriority="high" decoding="async" />
               </motion.div>
             </AnimatedSection>
           </div>
