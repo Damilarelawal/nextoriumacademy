@@ -37,7 +37,7 @@ const Footer = () => (
         <div className="sm:col-span-2 lg:col-span-1">
           <div className="flex items-center gap-3 mb-4">
             <div className="w-11 h-11 rounded-xl bg-primary-foreground/10 p-1.5 flex items-center justify-center">
-              <img src={logoMark} alt="Nextorium" className="w-full h-full object-contain" />
+              <img src={logoMark} alt="Nextorium" className="w-full h-full object-contain" width={220} height={205} loading="lazy" decoding="async" />
             </div>
             <div className="flex flex-col leading-tight">
               <span className="font-heading font-bold text-lg">Nextorium</span>

@@ -10,6 +10,7 @@ import ShareButtons from "@/components/ShareButtons";
 import AnimatedSection from "@/components/AnimatedSection";
 import CTASection from "@/components/CTASection";
 import blogHeroImg from "@/assets/blog-hero.jpg";
+import { getOptimizedImageUrl } from "@/lib/images";
 
 const ArticlePage = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -37,12 +38,24 @@ const ArticlePage = () => {
         <title>{article ? article.title : "Article Not Found — Nextorium"}</title>
         <meta name="description" content={article ? article.summary : "The article you're looking for doesn't exist."} />
         <link rel="canonical" href={article ? `https://nextorium-future-spark.lovable.app/blog/${article.slug}` : "https://nextorium-future-spark.lovable.app/blog"} />
+        <link rel="preconnect" href="https://images.unsplash.com" />
       </Helmet>
       <ReadingProgressBar />
       <main>
         {/* Header image */}
         <div className="w-full aspect-[16/9] sm:aspect-[3/1] overflow-hidden relative">
-          <img src={article.image} alt={article.title} className="w-full h-full object-cover" onError={(e) => { (e.currentTarget as HTMLImageElement).src = blogHeroImg; }} />
+          <img
+            src={getOptimizedImageUrl(article.image, 1440, 68)}
+            alt={article.title}
+            className="w-full h-full object-cover"
+            width={1440}
+            height={480}
+            loading="eager"
+            fetchPriority="high"
+            decoding="async"
+            sizes="100vw"
+            onError={(e) => { (e.currentTarget as HTMLImageElement).src = blogHeroImg; }}
+          />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" />
         </div>
 
@@ -119,7 +132,17 @@ const ArticlePage = () => {
                     <Link to={`/blog/${post.slug}`} className="group block h-full">
                       <div className="premium-card p-0 overflow-hidden h-full hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex flex-col">
                         <div className="aspect-[16/10] overflow-hidden">
-                          <img src={post.image} alt={post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" onError={(e) => { (e.currentTarget as HTMLImageElement).src = blogHeroImg; }} />
+                          <img
+                            src={getOptimizedImageUrl(post.image, 520, 62)}
+                            alt={post.title}
+                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            loading="lazy"
+                            decoding="async"
+                            width={520}
+                            height={325}
+                            sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                            onError={(e) => { (e.currentTarget as HTMLImageElement).src = blogHeroImg; }}
+                          />
                         </div>
                         <div className="p-5 flex flex-col flex-1">
                           <span className="text-xs font-medium text-accent mb-2">{post.category}</span>

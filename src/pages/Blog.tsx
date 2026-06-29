@@ -8,6 +8,7 @@ import { useState } from "react";
 import blogHeroImg from "@/assets/blog-hero.jpg";
 import { motion } from "framer-motion";
 import { articles } from "@/data/articles";
+import { getOptimizedImageUrl } from "@/lib/images";
 
 const categories = [
   { icon: BookOpen, title: "Study Tips & Learning Strategies", desc: "Proven methods to boost academic performance and build lasting study habits." },
@@ -29,6 +30,7 @@ const Blog = () => {
         <title>Blog &amp; Resources — Nextorium</title>
         <meta name="description" content="Expert advice, study strategies, and inspiring stories for students, parents, and educators from Nextorium Academy." />
         <link rel="canonical" href="https://nextorium-future-spark.lovable.app/blog" />
+        <link rel="preconnect" href="https://images.unsplash.com" />
       </Helmet>
       {/* Hero */}
       <section className="relative overflow-hidden" style={{ background: "var(--gradient-hero)" }}>
@@ -67,10 +69,14 @@ const Blog = () => {
                   <div className="premium-card p-0 overflow-hidden hover:-translate-y-1.5 hover:shadow-lg transition-all duration-300">
                     <div className="aspect-[16/9] overflow-hidden">
                       <img
-                        src={post.image}
+                        src={getOptimizedImageUrl(post.image, 760, 65)}
                         alt={post.title}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         loading="lazy"
+                        decoding="async"
+                        width={760}
+                        height={428}
+                        sizes="(min-width: 1024px) 50vw, 100vw"
                         onError={(e) => { (e.currentTarget as HTMLImageElement).src = blogHeroImg; }}
                       />
                     </div>
@@ -115,10 +121,14 @@ const Blog = () => {
                   <div className="premium-card p-0 overflow-hidden h-full hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex flex-col">
                     <div className="aspect-[16/10] overflow-hidden">
                       <img
-                        src={post.image}
+                        src={getOptimizedImageUrl(post.image, 520, 62)}
                         alt={post.title}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         loading="lazy"
+                        decoding="async"
+                        width={520}
+                        height={325}
+                        sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                         onError={(e) => { (e.currentTarget as HTMLImageElement).src = blogHeroImg; }}
                       />
                     </div>
