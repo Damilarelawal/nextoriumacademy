@@ -24,8 +24,8 @@ const Header = () => {
         <div className="flex items-center justify-between h-16 lg:h-18">
           {/* Logo */}
           <Link to="/" className="flex items-center shrink-0" aria-label="Nextorium Academy Consult home">
-            <img src={logo} alt="Nextorium Academy Consult" className="hidden sm:block h-10 lg:h-11 w-auto object-contain" />
-            <img src={logoMark} alt="Nextorium" className="sm:hidden h-9 w-auto" />
+            <img src={logo} alt="Nextorium Academy Consult" className="hidden sm:block h-10 lg:h-11 w-auto object-contain" width={420} height={93} decoding="async" />
+            <img src={logoMark} alt="Nextorium" className="sm:hidden h-9 w-auto" width={220} height={205} decoding="async" />
           </Link>
 
           {/* Desktop Nav */}
