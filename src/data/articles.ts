@@ -553,6 +553,80 @@ Choosing an online tutor is one of the most consequential decisions you'll make 
     image: "https://images.unsplash.com/photo-1577896851231-70ef18881754?w=1200&q=80",
     featured: true,
   },
+  {
+    id: "8",
+    slug: "student-success-story-math-bee-nextorium",
+    title: "From 3rd to 1st Place: A Nextorium Math Bee Success Story",
+    summary:
+      "How one Nextorium student climbed from 3rd place to 1st place in a 400-student Math Bee — and what it reveals about the mentorship philosophy behind every Nextorium tutoring relationship.",
+    content: `![Nextorium student holding her 1st place Math Bee medals](/__l5e/assets-v1/15b22b74-c7c5-4de8-8716-01ef8e30ac73/math-bee-champion.jpg)
+
+*A Math Bee champion, a year of quiet, consistent work, and a glimpse into the philosophy that shapes every student journey at Nextorium Academy Consult.*
+
+Every so often, a result comes in that reminds you exactly why this work matters. This is one of those stories.
+
+## Two Competitions, One Year Apart
+
+Last year, one of our students stepped onto the stage at a Math Bee competition alongside more than 400 other students. She placed **3rd individually** and helped her team secure **2nd place overall** — an outstanding result by any measure, and one that would have been a reasonable place to stop and simply be proud.
+
+She didn't stop there.
+
+This year, she returned to the same competition and came out as the **1st place winner in the 7th Grade Advanced category** — a full step up, earned through another year of steady, deliberate work.
+
+![Official Math Bee written test results showing 1st place in 7th Grade Advanced](/__l5e/assets-v1/29edd786-5c2c-484a-870c-02f8797a12b8/math-bee-results.jpg)
+
+It's the kind of trajectory that looks simple from the outside: 3rd place, then 1st place. But anyone who has coached a student through that climb knows how much discipline, confidence-building, and consistency sits underneath a jump like that.
+
+## The Tutor Behind the Growth
+
+The math tutor and guide who walked alongside her throughout this journey is part of the same team building **Nextorium Academy Consult**, a global tutoring and mentorship platform serving students across the USA, Canada, the UK, and beyond.
+
+Reflecting on the win, her tutor shared:
+
+> "Watching her growth, confidence, discipline, and love for Mathematics has been one of the most rewarding parts of my journey as a tutor and guide. Her consistency, determination, and teachable spirit continue to inspire me. You didn't just wish for improvement — you worked for it, and this victory is well deserved."
+
+Her tutor also credited the partnership that made the result possible, thanking her parent for their consistent support and encouragement throughout the process:
+
+> "Great results are always stronger when teachers and parents work together."
+
+That single line captures something central to how Nextorium approaches every student relationship: **tutoring isn't a solo effort.** It's a triangle — student, tutor, and parent — all moving in the same direction.
+
+## Why This Story Matters for Nextorium
+
+Nextorium Academy Consult was built on a simple belief: every student is capable of the kind of growth shown here, when they get **personalized attention, consistent mentorship, and a tutor who is genuinely invested in their progress** — not just their next assignment.
+
+This is exactly the kind of outcome-driven tutoring philosophy built into Nextorium's core services, whether a student is:
+
+- Preparing for **SAT, IGCSE, WAEC, JAMB, or A-Level** exams
+- Working through **core subjects** like Mathematics, English, and the Sciences
+- Building the **study skills, confidence, and discipline** that carry results far beyond a single test or competition
+
+Real academic transformation rarely happens overnight. It happens the way this one did: one consistent season of work, built on a strong tutor-student relationship, showing up again the following year even stronger than before.
+
+## From Potential to Excellence
+
+Her tutor summed up the moment simply:
+
+> "Moments like this remind me why I love teaching. Seeing students grow from potential to excellence is priceless."
+
+That philosophy — *potential to excellence* — isn't just a nice sentiment. It's the working model behind every tutoring relationship at Nextorium Academy Consult: start with a clear, honest picture of where a student stands today, build a personalized plan around their specific goals, and stay consistent long enough for the results to compound.
+
+Congratulations again to our champ on a well-earned 1st place finish. The future is bright — and for students working with Nextorium, this is exactly the kind of "only the beginning" we're here to help build.
+
+## Ready to see what a personalized learning plan could do for your child?
+
+Nextorium Academy Consult offers **free consultations and diagnostic assessments** to help students identify exactly where they stand and what it will take to reach their next goal — whether that's a test score, a grade improvement, or a competition win of their own.
+
+[Book a free consultation with Nextorium →](/contact)`,
+    author: "Nextorium Academy Consult",
+    authorRole: "Editorial Team",
+    date: "Jul 2, 2026",
+    readTime: "5 min read",
+    category: "Success Stories",
+    tags: ["Success Stories", "Math Tutor", "Mentorship", "Student Wins"],
+    image: "/__l5e/assets-v1/15b22b74-c7c5-4de8-8716-01ef8e30ac73/math-bee-champion.jpg",
+    featured: true,
+  },
 ];
 
 export const getArticleBySlug = (slug: string) => articles.find(a => a.slug === slug);
