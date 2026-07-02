@@ -31,14 +31,42 @@ const ArticlePage = () => {
 
   const related = getRelatedArticles(article);
   const url = typeof window !== "undefined" ? window.location.href : "";
+  const siteUrl = "https://nextorium-future-spark.lovable.app";
+  const canonicalUrl = `${siteUrl}/blog/${article.slug}`;
+  const absoluteImage = article.image.startsWith("http") ? article.image : `${siteUrl}${article.image}`;
+  const articleJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: article.title,
+    description: article.summary,
+    image: [absoluteImage],
+    datePublished: article.date,
+    author: { "@type": "Person", name: article.author },
+    publisher: {
+      "@type": "Organization",
+      name: "Nextorium Academy Consult",
+    },
+    mainEntityOfPage: canonicalUrl,
+    keywords: article.tags.join(", "),
+  };
 
   return (
     <>
       <Helmet>
         <title>{article ? article.title : "Article Not Found — Nextorium"}</title>
         <meta name="description" content={article ? article.summary : "The article you're looking for doesn't exist."} />
-        <link rel="canonical" href={article ? `https://nextorium-future-spark.lovable.app/blog/${article.slug}` : "https://nextorium-future-spark.lovable.app/blog"} />
+        <link rel="canonical" href={canonicalUrl} />
+        <meta property="og:type" content="article" />
+        <meta property="og:title" content={article.title} />
+        <meta property="og:description" content={article.summary} />
+        <meta property="og:url" content={canonicalUrl} />
+        <meta property="og:image" content={absoluteImage} />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={article.title} />
+        <meta name="twitter:description" content={article.summary} />
+        <meta name="twitter:image" content={absoluteImage} />
         <link rel="preconnect" href="https://images.unsplash.com" />
+        <script type="application/ld+json">{JSON.stringify(articleJsonLd)}</script>
       </Helmet>
       <ReadingProgressBar />
       <main>
