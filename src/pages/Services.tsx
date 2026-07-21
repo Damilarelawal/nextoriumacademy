@@ -41,6 +41,11 @@ const Services = () => {
         <title>Services — Nextorium Academy</title>
         <meta name="description" content="Comprehensive academic tutoring, test prep, mentorship, future skills, and outreach programs for students worldwide." />
         <link rel="canonical" href="https://nextorium-future-spark.lovable.app/services" />
+        <meta property="og:title" content="Nextorium Services — Tutoring, Test Prep &amp; Mentorship" />
+        <meta property="og:description" content="Academic tutoring, region-specific test prep (SAT, GCSE, IELTS, JAMB &amp; more), mentorship, future skills, and outreach programs for every learner." />
+        <meta property="og:url" content="https://nextorium-future-spark.lovable.app/services" />
+        <meta name="twitter:title" content="Nextorium Services — Tutoring, Test Prep &amp; Mentorship" />
+        <meta name="twitter:description" content="Academic tutoring, region-specific test prep, mentorship, future skills, and outreach programs for every learner." />
       </Helmet>
       {/* Hero */}
       <section className="relative overflow-hidden" style={{ background: "var(--gradient-hero)" }}>

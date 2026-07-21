@@ -1,0 +1,25 @@
+# Nextorium Academy Consult
+
+> Global online tutoring, mentorship, test preparation, and future-ready skills for students across the USA, Canada, UK, and Europe.
+
+Nextorium Academy Consult delivers personalized 1:1 online tutoring (primary through high school), standardized test prep (SAT, ACT, GCSE, A-Levels, IELTS, JAMB and 20+ exams), mentorship, and future-skills training (coding, web development, Web3 literacy). New enrollees receive their first 2 weeks free.
+
+## Pages
+
+- [Home](/): Overview of programs, differentiators, testimonials, and FAQs.
+- [About](/about): Mission, vision, story, and why families choose Nextorium.
+- [Services](/services): Academic tutoring, test prep by region, mentorship, future skills, and outreach.
+- [Blog](/blog): Articles for students, parents, and educators.
+- [Contact](/contact): Book a free consultation or reach an advisor.
+- [Careers](/careers): Tutor, mentor, and content roles at Nextorium.
+
+## Blog
+
+- [How to Ace the Digital SAT in 2025](/blog/how-to-ace-the-digital-sat-2025): Strategy guide for the new digital SAT.
+- [SAT vs. ACT — Which Test Is Right for You?](/blog/sat-vs-act-which-test-is-right-for-you): Compare the two exams.
+- [Why Every Student Needs a Mentor](/blog/why-every-student-needs-a-mentor): The case for mentorship.
+- [How to Prepare for IELTS in 8 Weeks](/blog/how-to-prepare-for-ielts-in-8-weeks): 8-week IELTS study plan.
+- [Mastering IGCSE Science](/blog/mastering-igcse-science): Study tactics for IGCSE Sciences.
+- [Creating a Learning-Friendly Home Environment](/blog/creating-a-learning-friendly-home-environment): Tips for parents.
+- [How to Evaluate and Choose the Best Online Tutoring Service](/blog/how-to-choose-online-tutor): 2025 buyer's checklist.
+- [From 3rd to 1st Place: A Nextorium Math Bee Success Story](/blog/student-success-story-math-bee-nextorium): Student success story.

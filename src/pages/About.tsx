@@ -31,6 +31,11 @@ const About = () => (
       <title>About Us — Nextorium Academy</title>
       <meta name="description" content="Learn about Nextorium Academy Consult's mission, vision, and why families choose us for global online tutoring and mentorship." />
       <link rel="canonical" href="https://nextorium-future-spark.lovable.app/about" />
+      <meta property="og:title" content="About Nextorium — Guiding Minds, Shaping Futures" />
+      <meta property="og:description" content="Our mission, vision, and story: a global online tutoring and mentorship organization empowering students across the USA, Canada, UK, and Europe." />
+      <meta property="og:url" content="https://nextorium-future-spark.lovable.app/about" />
+      <meta name="twitter:title" content="About Nextorium — Guiding Minds, Shaping Futures" />
+      <meta name="twitter:description" content="Our mission, vision, and story: a global online tutoring and mentorship organization empowering students across the USA, Canada, UK, and Europe." />
     </Helmet>
     {/* Hero */}
     <section className="relative overflow-hidden" style={{ background: "var(--gradient-hero)" }}>
