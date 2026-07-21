@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "15b22b74-c7c5-4de8-8716-01ef8e30ac73",
-  "project_id": "2548c9ba-c610-4ac7-ac90-dce858129337",
-  "url": "/__l5e/assets-v1/15b22b74-c7c5-4de8-8716-01ef8e30ac73/math-bee-champion.jpg",
-  "r2_key": "a/v1/2548c9ba-c610-4ac7-ac90-dce858129337/15b22b74-c7c5-4de8-8716-01ef8e30ac73/math-bee-champion.jpg",
-  "original_filename": "math-bee-champion.jpg",
-  "size": 65906,
   "content_type": "image/jpeg",
-  "created_at": "2026-07-02T12:20:34Z"
+  "created_at": "2026-07-02T12:20:34Z",
+  "original_filename": "math-bee-champion.jpg",
+  "project_id": "c1f4a949-c7dd-404f-a7c9-dd661090488f",
+  "r2_key": "a/v1/c1f4a949-c7dd-404f-a7c9-dd661090488f/15b22b74-c7c5-4de8-8716-01ef8e30ac73/math-bee-champion.jpg",
+  "size": 65906,
+  "url": "/__l5e/assets-v1/15b22b74-c7c5-4de8-8716-01ef8e30ac73/math-bee-champion.jpg",
+  "version": 1
 }
