@@ -654,7 +654,6 @@ var list_articles_default = defineTool({
 // src/lib/mcp/tools/get-article.ts
 import { defineTool as defineTool2 } from "npm:@lovable.dev/mcp-js@0.24.0";
 import { z as z2 } from "npm:zod@^4.4.3";
-import { articles as articles2 } from "npm:@/data/articles";
 var get_article_default = defineTool2({
   name: "get_article",
   title: "Get blog article",
@@ -664,7 +663,7 @@ var get_article_default = defineTool2({
   },
   annotations: { readOnlyHint: true, idempotentHint: true, openWorldHint: false },
   handler: ({ slug }) => {
-    const article = articles2.find((a) => a.slug === slug);
+    const article = articles.find((a) => a.slug === slug);
     if (!article) {
       return { content: [{ type: "text", text: `No article found for slug "${slug}".` }], isError: true };
     }
