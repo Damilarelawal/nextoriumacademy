@@ -31,6 +31,11 @@ const Blog = () => {
         <meta name="description" content="Expert advice, study strategies, and inspiring stories for students, parents, and educators from Nextorium Academy." />
         <link rel="canonical" href="https://nextorium-future-spark.lovable.app/blog" />
         <link rel="preconnect" href="https://images.unsplash.com" />
+        <meta property="og:title" content="Nextorium Blog — Insights for Students, Parents &amp; Educators" />
+        <meta property="og:description" content="Study strategies, test-prep guides, mentorship insights, and student success stories from the Nextorium team." />
+        <meta property="og:url" content="https://nextorium-future-spark.lovable.app/blog" />
+        <meta name="twitter:title" content="Nextorium Blog — Insights for Students, Parents &amp; Educators" />
+        <meta name="twitter:description" content="Study strategies, test-prep guides, mentorship insights, and student success stories from the Nextorium team." />
       </Helmet>
       {/* Hero */}
       <section className="relative overflow-hidden" style={{ background: "var(--gradient-hero)" }}>

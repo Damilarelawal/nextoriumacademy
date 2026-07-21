@@ -42,6 +42,11 @@ const Careers = () => {
         <title>Careers — Nextorium Academy</title>
         <meta name="description" content="Join the Nextorium team. Explore tutoring, mentorship, and content development roles with a global online education leader." />
         <link rel="canonical" href="https://nextorium-future-spark.lovable.app/careers" />
+        <meta property="og:title" content="Careers at Nextorium — Join Our Global Teaching Team" />
+        <meta property="og:description" content="Tutor, mentor, content developer, and program roles at a global online education leader serving students across four continents." />
+        <meta property="og:url" content="https://nextorium-future-spark.lovable.app/careers" />
+        <meta name="twitter:title" content="Careers at Nextorium — Join Our Global Teaching Team" />
+        <meta name="twitter:description" content="Tutor, mentor, content developer, and program roles at a global online education leader." />
       </Helmet>
       <section className="relative overflow-hidden" style={{ background: "var(--gradient-hero)" }}>
         <div className="container-wide mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">

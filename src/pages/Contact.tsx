@@ -32,6 +32,11 @@ const Contact = () => {
         <title>Contact — Nextorium Academy</title>
         <meta name="description" content="Book a free consultation, ask a question, or learn more about Nextorium Academy's tutoring and mentorship programs." />
         <link rel="canonical" href="https://nextorium-future-spark.lovable.app/contact" />
+        <meta property="og:title" content="Contact Nextorium — Book a Free Consultation" />
+        <meta property="og:description" content="Talk to an advisor, book a free consultation, or reach our team in Nigeria and the USA. Your first 2 weeks are free." />
+        <meta property="og:url" content="https://nextorium-future-spark.lovable.app/contact" />
+        <meta name="twitter:title" content="Contact Nextorium — Book a Free Consultation" />
+        <meta name="twitter:description" content="Talk to an advisor, book a free consultation, or reach our team in Nigeria and the USA." />
       </Helmet>
       <section className="relative overflow-hidden" style={{ background: "var(--gradient-hero)" }}>
         <div className="container-wide mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
