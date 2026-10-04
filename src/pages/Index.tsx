@@ -17,7 +17,7 @@ import codingImg from "@/assets/student-coding.jpg";
 
 const whatWeDo = [
   { icon: BookOpen, title: "Academic Tutoring", desc: "Personalized support across core subjects for every grade level, from primary to high school.", color: "bg-blue-50 text-blue-600" },
-  { icon: Target, title: "Test Preparation", desc: "Expert prep for SAT, ACT, GCSE, A-Levels, IELTS, JAMB, and 20+ standardized exams worldwide.", color: "bg-emerald-50 text-emerald-600" },
+  { icon: Target, title: "Test Preparation", desc: "Expert prep for SAT, ACT, ASVAB, GCSE, A-Levels, IELTS, JAMB, and 20+ standardized exams worldwide.", color: "bg-emerald-50 text-emerald-600" },
   { icon: Users, title: "Mentorship & Guidance", desc: "Goal-setting, study habits, career direction, and confidence-building with dedicated mentors.", color: "bg-amber-50 text-amber-600" },
   { icon: Code, title: "Future Skills", desc: "Coding, web development, Web3/DeFi literacy, critical thinking, and communication training.", color: "bg-violet-50 text-violet-600" },
   { icon: Globe, title: "Educational Outreach", desc: "Community workshops, partnerships, and access-oriented programs to widen opportunity.", color: "bg-rose-50 text-rose-600" },
