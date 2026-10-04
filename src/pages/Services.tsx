@@ -18,7 +18,7 @@ const navItems = [
   { id: "workshops", label: "Workshops & Bootcamps", icon: Calendar },
 ];
 
-const usaExams = ["PSAT", "SAT", "ACT", "HSPT", "AP Exams", "GED"];
+const usaExams = ["PSAT", "SAT", "ACT", "ASVAB", "HSPT", "AP Exams", "GED"];
 const ukExams = ["GCSE & IGCSE", "A-Levels", "11+ and 13+", "UKiset", "IELTS"];
 const canadaExams = ["SSAT", "CAEL", "CELPIP", "GED Canada", "SAT/ACT"];
 const intlExams = ["WAEC", "NECO", "JAMB", "GMAT", "TOEFL", "IB"];
