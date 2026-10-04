@@ -5,11 +5,12 @@ import CTASection from "@/components/CTASection";
 import { Mail, Phone, Clock, MapPin, Send, Smartphone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useToast } from "@/hooks/use-toast";
+import { supabase } from "@/integrations/supabase/client";
 
 const contactInfo = [
   { icon: Mail, title: "Email Us", value: "nextoriumacademy@gmail.com", href: "mailto:nextoriumacademy@gmail.com" },
   { icon: Phone, title: "WhatsApp (Nigeria)", value: "+234 704 950 4465", href: "https://wa.me/2347049504465" },
-  { icon: Smartphone, title: "USA Contact", value: "+1 (To be updated)", href: "" },
+  { icon: Smartphone, title: "USA Contact", value: "Coming soon — reach us on WhatsApp or email in the meantime", href: "" },
   { icon: Clock, title: "Hours", value: "Mon–Sat: 24 hours | Sun: Closed", href: "" },
   { icon: MapPin, title: "Locations", value: "USA • Canada • UK • Europe • Nigeria", href: "" },
 ];
@@ -19,9 +20,23 @@ const inquiryTypes = ["General Inquiry", "Enrollment", "Academic Tutoring", "Tes
 const Contact = () => {
   const { toast } = useToast();
   const [form, setForm] = useState({ name: "", email: "", phone: "", type: "", message: "" });
+  const [sending, setSending] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    setSending(true);
+    const { error } = await supabase.from("contact_messages").insert({
+      name: form.name,
+      email: form.email,
+      phone: form.phone || null,
+      inquiry_type: form.type,
+      message: form.message,
+    });
+    setSending(false);
+    if (error) {
+      toast({ title: "Something went wrong", description: "Your message could not be sent. Please try again or email us directly.", variant: "destructive" });
+      return;
+    }
     toast({ title: "Message Sent!", description: "We'll get back to you within 24 hours." });
     setForm({ name: "", email: "", phone: "", type: "", message: "" });
   };
@@ -132,8 +147,8 @@ const Contact = () => {
                   onChange={(e) => setForm({ ...form, message: e.target.value })}
                   className="w-full rounded-xl px-4 py-3 border border-border bg-card text-sm outline-none focus:ring-2 focus:ring-accent/30 resize-none"
                 />
-                <Button type="submit" size="lg" className="w-full bg-accent text-accent-foreground hover:bg-accent/90 rounded-full text-base">
-                  Send Message <Send className="ml-2 w-4 h-4" />
+                <Button type="submit" size="lg" disabled={sending} className="w-full bg-accent text-accent-foreground hover:bg-accent/90 rounded-full text-base">
+                  {sending ? "Sending…" : "Send Message"} <Send className="ml-2 w-4 h-4" />
                 </Button>
               </form>
             </AnimatedSection>
