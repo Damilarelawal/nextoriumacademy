@@ -9,6 +9,7 @@ Nextorium Academy Consult delivers personalized 1:1 online tutoring (primary thr
 - [Home](/): Overview of programs, differentiators, testimonials, and FAQs.
 - [About](/about): Mission, vision, story, and why families choose Nextorium.
 - [Services](/services): Academic tutoring, test prep by region, mentorship, future skills, and outreach.
+- [Math Tutoring](/services/math-tutoring): Personalized 1:1 online math tutoring for all levels and exams.
 - [Blog](/blog): Articles for students, parents, and educators.
 - [Contact](/contact): Book a free consultation or reach an advisor.
 - [Careers](/careers): Tutor, mentor, and content roles at Nextorium.
