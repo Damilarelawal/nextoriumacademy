@@ -11,6 +11,7 @@ import ScrollToTop from "@/components/ScrollToTop";
 import Index from "./pages/Index";
 import About from "./pages/About";
 import Services from "./pages/Services";
+import MathTutoring from "./pages/MathTutoring";
 import Blog from "./pages/Blog";
 import ArticlePage from "./pages/ArticlePage";
 import Contact from "./pages/Contact";
@@ -32,6 +33,7 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/about" element={<About />} />
           <Route path="/services" element={<Services />} />
+          <Route path="/services/math-tutoring" element={<MathTutoring />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<ArticlePage />} />
           <Route path="/contact" element={<Contact />} />
