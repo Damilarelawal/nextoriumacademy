@@ -35,7 +35,7 @@ const differentiators = [
 
 const testimonials = [
   { name: "Adaeze O.", role: "Parent, Lagos, Nigeria", quote: "My son's confidence in math has grown tremendously since joining Nextorium.", rating: 5 },
-  { name: "James K.", role: "Student, United States", quote: "Nextorium helped me score above 1400 on the SAT. The mentorship made all the difference.", rating: 5 },
+  { name: "James K.", role: "Student, United States", quote: "Nextorium helped me score above 1200 on the SAT. The mentorship made all the difference.", rating: 5 },
   { name: "Priya S.", role: "Parent, Canada", quote: "The mentorship program gave my daughter clarity on her career path. Truly invaluable.", rating: 5 },
   { name: "Emeka N.", role: "Student, UK", quote: "The GCSE prep was exactly what I needed. My tutor made complex topics feel manageable.", rating: 5 },
 ];
