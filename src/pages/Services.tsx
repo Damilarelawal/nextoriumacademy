@@ -121,6 +121,13 @@ const Services = () => {
               </AnimatedSection>
             ))}
           </div>
+          <AnimatedSection delay={0.15}>
+            <div className="mt-8 text-center">
+              <Link to="/services/math-tutoring" className="text-accent font-medium hover:underline">
+                Explore our dedicated Math Tutoring program →
+              </Link>
+            </div>
+          </AnimatedSection>
         </div>
       </section>
 
