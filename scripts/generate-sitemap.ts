@@ -2,7 +2,7 @@ import { writeFileSync } from "fs";
 import { resolve } from "path";
 import { articles } from "../src/data/articles.ts";
 
-const BASE_URL = "https://nextoriumacademy.lovable.app";
+const BASE_URL = "https://nextoriumacademy.com";
 
 interface SitemapEntry {
   path: string;

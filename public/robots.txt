@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://nextoriumacademy.lovable.app/sitemap.xml
+Sitemap: https://nextoriumacademy.com/sitemap.xml
