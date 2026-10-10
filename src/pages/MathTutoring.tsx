@@ -58,6 +58,7 @@ const MathTutoring = () => {
         <div className="container-wide mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
           <AnimatedSection>
             <div className="max-w-3xl text-primary-foreground">
+              <BackLink />
               <span className="text-accent text-sm font-semibold uppercase tracking-wider">Math Tutoring</span>
               <h1 className="text-4xl sm:text-5xl font-heading font-bold mt-2 mb-6 leading-[1.1]">
                 Online Math Tutoring That Builds Real Confidence
