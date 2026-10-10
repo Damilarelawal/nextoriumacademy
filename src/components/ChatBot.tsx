@@ -36,7 +36,7 @@ function getBotResponse(input: string): string {
       // Whole-word match so "contact" doesn't trigger the "act" exam keyword
       const escaped = k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
       const lead = /^\w/.test(k) ? "\\b" : "";
-      const trail = /\w$/.test(k) ? "\\b" : "";
+      const trail = /\w$/.test(k) ? "(?:s|es)?\\b" : "\\b";
       return new RegExp(lead + escaped + trail).test(lower);
     })) return response;
   }
