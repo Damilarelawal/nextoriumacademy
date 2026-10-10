@@ -99,7 +99,7 @@ const Services = () => {
               <p className="text-muted-foreground leading-relaxed">Expert tutoring across all core subjects, tailored to your child's curriculum, learning style, and goals.</p>
             </div>
           </AnimatedSection>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="mobile-rail sm:grid-cols-2 lg:grid-cols-3 sm:gap-6">
             {[
               { title: "Primary School", sub: "Grades 1–5 / KS1–KS2", items: ["Mathematics & Numeracy", "English Language & Literature", "Basic & Applied Sciences", "Homework Help"] },
               { title: "Middle School", sub: "Grades 6–8 / KS3 / Lower Secondary", items: ["All Core Subjects", "Economics & Social Studies", "Study Skills", "Transition Readiness"] },
@@ -200,7 +200,7 @@ const Services = () => {
               <h2 className="text-3xl sm:text-4xl font-heading font-bold mt-2 mb-4">More Than Tutoring — Holistic Student Support</h2>
             </div>
           </AnimatedSection>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="mobile-rail sm:grid-cols-2 lg:grid-cols-3 sm:gap-6">
             {[
               { title: "Goal Setting", desc: "Helping students define clear academic and personal goals with actionable milestones." },
               { title: "Study Habits & Motivation", desc: "Building effective routines, time management skills, and intrinsic motivation." },
@@ -258,7 +258,7 @@ const Services = () => {
               </p>
             </div>
           </AnimatedSection>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div className="mobile-rail sm:grid-cols-2 lg:grid-cols-4 sm:gap-5">
             {[
               "Free and subsidized tutoring for rural and low-income students",
               "Teacher training and digital education workshops",

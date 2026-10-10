@@ -119,12 +119,12 @@ const About = () => (
     <section className="section-padding bg-background">
       <div className="container-wide mx-auto">
         <AnimatedSection>
-          <div className="text-center mb-14">
+          <div className="text-center mb-8 sm:mb-14">
             <span className="text-accent text-sm font-semibold uppercase tracking-wider">Our Foundation</span>
             <h2 className="text-3xl sm:text-4xl font-heading font-bold mt-2 mb-4">Core Values</h2>
           </div>
         </AnimatedSection>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+        <div className="mobile-rail sm:grid-cols-2 lg:grid-cols-5 sm:gap-5">
           {coreValues.map((v, i) => (
             <AnimatedSection key={v.title} delay={i * 0.08}>
               <div className="premium-card text-center h-full hover:-translate-y-1 group">

@@ -68,7 +68,7 @@ const Careers = () => {
       <section className="section-padding bg-background">
         <div className="container-wide mx-auto">
           <AnimatedSection>
-            <div className="text-center mb-14">
+            <div className="text-center mb-8 sm:mb-14">
               <span className="text-accent text-sm font-semibold uppercase tracking-wider">Why Join Us</span>
               <h2 className="text-3xl sm:text-4xl font-heading font-bold mt-2 mb-4">Build Your Career With Nextorium</h2>
             </div>
