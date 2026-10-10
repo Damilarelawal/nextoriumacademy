@@ -124,15 +124,17 @@ const About = () => (
             <h2 className="text-3xl sm:text-4xl font-heading font-bold mt-2 mb-4">Core Values</h2>
           </div>
         </AnimatedSection>
-        <div className="mobile-rail sm:grid-cols-2 lg:grid-cols-5 sm:gap-5">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5 sm:gap-5">
           {coreValues.map((v, i) => (
             <AnimatedSection key={v.title} delay={i * 0.08}>
-              <div className="premium-card text-center h-full hover:-translate-y-1 group">
-                <div className="w-11 h-11 rounded-xl bg-accent/10 flex items-center justify-center mx-auto mb-4 group-hover:bg-accent transition-colors">
+              <div className="premium-card h-full hover:-translate-y-1 group flex items-start gap-4 sm:flex-col sm:items-center sm:text-center">
+                <div className="w-11 h-11 rounded-xl bg-accent/10 flex items-center justify-center shrink-0 sm:mx-auto sm:mb-4 group-hover:bg-accent transition-colors">
                   <v.icon className="w-5 h-5 text-accent group-hover:text-accent-foreground transition-colors" />
                 </div>
-                <h3 className="font-heading font-semibold text-base mb-2">{v.title}</h3>
-                <p className="text-xs text-muted-foreground leading-relaxed">{v.desc}</p>
+                <div>
+                  <h3 className="font-heading font-semibold text-base mb-1 sm:mb-2">{v.title}</h3>
+                  <p className="text-xs text-muted-foreground leading-relaxed">{v.desc}</p>
+                </div>
               </div>
             </AnimatedSection>
           ))}
