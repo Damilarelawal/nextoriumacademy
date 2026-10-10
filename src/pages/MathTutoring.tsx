@@ -11,17 +11,19 @@ const BackLink = () => {
   const hasHistory = typeof window !== "undefined" && (window.history.state?.idx ?? 0) > 0;
 
   return (
-    <button
-      type="button"
-      aria-label="Go back to the previous page"
-      onClick={() => (hasHistory ? navigate(-1) : navigate("/services"))}
-      className="group inline-flex items-center gap-2 mb-6 text-sm font-medium text-primary-foreground/70 hover:text-accent transition-colors"
-    >
-      <span className="inline-flex w-8 h-8 items-center justify-center rounded-full border border-primary-foreground/25 bg-primary-foreground/5 group-hover:border-accent/60 group-hover:bg-accent/10 transition-colors">
-        <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-0.5" />
-      </span>
-      Back
-    </button>
+    <div className="mb-6">
+      <button
+        type="button"
+        aria-label="Go back to the previous page"
+        onClick={() => (hasHistory ? navigate(-1) : navigate("/services"))}
+        className="group inline-flex items-center gap-2 text-sm font-medium text-primary-foreground/70 hover:text-accent transition-colors"
+      >
+        <span className="inline-flex w-8 h-8 items-center justify-center rounded-full border border-primary-foreground/25 bg-primary-foreground/5 group-hover:border-accent/60 group-hover:bg-accent/10 transition-colors">
+          <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-0.5" />
+        </span>
+        Back
+      </button>
+    </div>
   );
 };
 
