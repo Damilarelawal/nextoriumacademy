@@ -48,10 +48,10 @@ const MathTutoring = () => {
       <Helmet>
         <title>Online Math Tutoring — Personalized 1:1 Math Tutors | Nextorium Academy</title>
         <meta name="description" content="Personalized online math tutoring for primary, middle, and high school students. Expert 1:1 math tutors for SAT, ACT, GCSE, A-Level & JAMB prep. First 2 weeks free." />
-        <link rel="canonical" href="https://nextoriumacademy.lovable.app/services/math-tutoring" />
+        <link rel="canonical" href="https://nextoriumacademy.com/services/math-tutoring" />
         <meta property="og:title" content="Online Math Tutoring — Personalized 1:1 Math Tutors | Nextorium Academy" />
         <meta property="og:description" content="Expert 1:1 online math tutoring for every level — from primary numeracy to SAT, ACT, GCSE and A-Level exam prep. First 2 weeks free." />
-        <meta property="og:url" content="https://nextoriumacademy.lovable.app/services/math-tutoring" />
+        <meta property="og:url" content="https://nextoriumacademy.com/services/math-tutoring" />
         <meta name="twitter:title" content="Online Math Tutoring — Personalized 1:1 Math Tutors | Nextorium Academy" />
         <meta name="twitter:description" content="Expert 1:1 online math tutoring for every level — from primary numeracy to SAT, ACT, GCSE and A-Level exam prep." />
       </Helmet>

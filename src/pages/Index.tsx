@@ -63,18 +63,18 @@ const Index = () => (
     <Helmet>
       <title>Nextorium Academy | Global Tutoring &amp; Mentorship</title>
       <meta name="description" content="Personalized tutoring, mentorship, test prep &amp; future-ready skills for students across the USA, Canada, UK &amp; Europe. First 2 weeks free!" />
-      <link rel="canonical" href="https://nextorium-future-spark.lovable.app/" />
+      <link rel="canonical" href="https://nextoriumacademy.com/" />
       <meta property="og:title" content="Nextorium Academy — Personalized Online Tutoring &amp; Mentorship" />
       <meta property="og:description" content="1:1 tutoring, mentorship, test prep, and future-ready skills for students across the USA, Canada, UK &amp; Europe. Your first 2 weeks are free." />
-      <meta property="og:url" content="https://nextorium-future-spark.lovable.app/" />
+      <meta property="og:url" content="https://nextoriumacademy.com/" />
       <meta name="twitter:title" content="Nextorium Academy — Personalized Online Tutoring &amp; Mentorship" />
       <meta name="twitter:description" content="1:1 tutoring, mentorship, test prep, and future-ready skills for students worldwide. First 2 weeks free." />
       <script type="application/ld+json">{JSON.stringify({
         "@context": "https://schema.org",
         "@type": "Organization",
         name: "Nextorium Academy Consult",
-        url: "https://nextorium-future-spark.lovable.app/",
-        logo: "https://nextorium-future-spark.lovable.app/favicon.png",
+        url: "https://nextoriumacademy.com/",
+        logo: "https://nextoriumacademy.com/favicon.png",
         sameAs: [
           "https://www.instagram.com/nextoriumacademyconsult/",
           "https://www.tiktok.com/@nextoriumacademyconsult",
@@ -86,7 +86,7 @@ const Index = () => (
         "@context": "https://schema.org",
         "@type": "WebSite",
         name: "Nextorium Academy Consult",
-        url: "https://nextorium-future-spark.lovable.app/",
+        url: "https://nextoriumacademy.com/",
       })}</script>
       <script type="application/ld+json">{JSON.stringify({
         "@context": "https://schema.org",
