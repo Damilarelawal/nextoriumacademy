@@ -704,7 +704,7 @@ import { defineTool as defineTool4 } from "npm:@lovable.dev/mcp-js@0.24.0";
 var contact = {
   organization: "Nextorium Academy Consult",
   email: "nextoriumacademy@gmail.com",
-  whatsapp_nigeria: "+2347049504465",
+  whatsapp_nigeria: "09017734318",
   whatsapp_usa: "+12296425934",
   hours: "Monday\u2013Saturday, 24 hours. Sunday: closed.",
   website: "https://nextorium.lovable.app",
