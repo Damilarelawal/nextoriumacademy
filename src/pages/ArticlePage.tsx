@@ -31,7 +31,7 @@ const ArticlePage = () => {
 
   const related = getRelatedArticles(article);
   const url = typeof window !== "undefined" ? window.location.href : "";
-  const siteUrl = "https://nextorium-future-spark.lovable.app";
+  const siteUrl = "https://nextoriumacademy.com";
   const canonicalUrl = `${siteUrl}/blog/${article.slug}`;
   const absoluteImage = article.image.startsWith("http") ? article.image : `${siteUrl}${article.image}`;
   const articleJsonLd = {

@@ -40,10 +40,10 @@ const Services = () => {
       <Helmet>
         <title>Services — Nextorium Academy</title>
         <meta name="description" content="Comprehensive academic tutoring, test prep, mentorship, future skills, and outreach programs for students worldwide." />
-        <link rel="canonical" href="https://nextorium-future-spark.lovable.app/services" />
+        <link rel="canonical" href="https://nextoriumacademy.com/services" />
         <meta property="og:title" content="Nextorium Services — Tutoring, Test Prep &amp; Mentorship" />
         <meta property="og:description" content="Academic tutoring, region-specific test prep (SAT, GCSE, IELTS, JAMB &amp; more), mentorship, future skills, and outreach programs for every learner." />
-        <meta property="og:url" content="https://nextorium-future-spark.lovable.app/services" />
+        <meta property="og:url" content="https://nextoriumacademy.com/services" />
         <meta name="twitter:title" content="Nextorium Services — Tutoring, Test Prep &amp; Mentorship" />
         <meta name="twitter:description" content="Academic tutoring, region-specific test prep, mentorship, future skills, and outreach programs for every learner." />
       </Helmet>
