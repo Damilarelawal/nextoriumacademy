@@ -4,6 +4,7 @@ const contact = {
   organization: "Nextorium Academy Consult",
   email: "nextoriumacademy@gmail.com",
   whatsapp_nigeria: "+2347049504465",
+  whatsapp_usa: "+12296425934",
   hours: "Monday–Saturday, 24 hours. Sunday: closed.",
   website: "https://nextorium.lovable.app",
   launch_offer: "First 2 weeks free for new enrollees.",

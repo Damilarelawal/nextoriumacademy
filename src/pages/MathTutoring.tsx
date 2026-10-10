@@ -4,6 +4,8 @@ import AnimatedSection from "@/components/AnimatedSection";
 import CTASection from "@/components/CTASection";
 import { Button } from "@/components/ui/button";
 import { Calculator, TrendingUp, Globe2, CheckCircle2, ArrowRight, ArrowLeft } from "lucide-react";
+import { motion } from "framer-motion";
+import mathChalkboard from "@/assets/math-chalkboard.jpg.asset.json";
 
 /** Returns to the page the visitor came from; falls back to Services when they landed here directly. */
 const BackLink = () => {
@@ -58,21 +60,28 @@ const MathTutoring = () => {
 
       <section className="relative overflow-hidden" style={{ background: "var(--gradient-hero)" }}>
         <div className="container-wide mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
-          <AnimatedSection>
-            <div className="max-w-3xl text-primary-foreground">
-              <BackLink />
-              <span className="text-accent text-sm font-semibold uppercase tracking-wider">Math Tutoring</span>
-              <h1 className="text-4xl sm:text-5xl font-heading font-bold mt-2 mb-6 leading-[1.1]">
-                Online Math Tutoring That Builds Real Confidence
-              </h1>
-              <p className="text-lg text-primary-foreground/80 leading-relaxed max-w-2xl mb-8">
-                Personalized 1:1 math tutoring for students in the USA, Canada, UK, Europe, and Nigeria — from primary numeracy to SAT, ACT, GCSE, A-Level, and JAMB exam prep.
-              </p>
-              <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 rounded-full">
-                <Link to="/contact">Book a Free Consultation <ArrowRight className="ml-2 w-4 h-4" /></Link>
-              </Button>
-            </div>
-          </AnimatedSection>
+          <div className="grid lg:grid-cols-2 gap-10 lg:gap-12 items-center">
+            <AnimatedSection direction="left">
+              <div className="max-w-3xl text-primary-foreground">
+                <BackLink />
+                <span className="text-accent text-sm font-semibold uppercase tracking-wider">Math Tutoring</span>
+                <h1 className="text-4xl sm:text-5xl font-heading font-bold mt-2 mb-6 leading-[1.1]">
+                  Online Math Tutoring That Builds Real Confidence
+                </h1>
+                <p className="text-lg text-primary-foreground/80 leading-relaxed max-w-2xl mb-8">
+                  Personalized 1:1 math tutoring for students in the USA, Canada, UK, Europe, and Nigeria — from primary numeracy to SAT, ACT, GCSE, A-Level, and JAMB exam prep.
+                </p>
+                <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 rounded-full">
+                  <Link to="/contact">Book a Free Consultation <ArrowRight className="ml-2 w-4 h-4" /></Link>
+                </Button>
+              </div>
+            </AnimatedSection>
+            <AnimatedSection direction="right" delay={0.2}>
+              <motion.div animate={{ y: [0, -6, 0] }} transition={{ duration: 4, repeat: Infinity }}>
+                <img src={mathChalkboard.url} alt="Students solving math problems on a classroom chalkboard" className="rounded-2xl shadow-2xl w-full h-[260px] sm:h-[360px] lg:h-[420px] object-cover" width={1200} height={800} loading="eager" fetchPriority="high" decoding="async" />
+              </motion.div>
+            </AnimatedSection>
+          </div>
         </div>
       </section>
 
