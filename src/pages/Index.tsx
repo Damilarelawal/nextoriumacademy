@@ -73,6 +73,7 @@ const Index = () => (
         "@context": "https://schema.org",
         "@type": "Organization",
         name: "Nextorium Academy Consult",
+        alternateName: ["Nextorium Academy", "Nextorium"],
         url: "https://nextoriumacademy.com/",
         logo: "https://nextoriumacademy.com/favicon.png",
         sameAs: [
