@@ -112,7 +112,7 @@
 
 @layer components {
   .section-padding {
-    @apply px-4 sm:px-6 lg:px-8 py-10 sm:py-16 lg:py-24;
+    @apply px-4 sm:px-6 lg:px-8 py-8 sm:py-16 lg:py-24;
   }
 
   .container-narrow {
@@ -128,7 +128,7 @@
   }
 
   .premium-card {
-    @apply bg-card border border-border rounded-2xl p-6 sm:p-8 shadow-sm hover:shadow-md transition-all duration-300;
+    @apply bg-card border border-border rounded-2xl p-4 sm:p-8 shadow-sm hover:shadow-md transition-all duration-300;
   }
 
   .gradient-text {
@@ -159,5 +159,16 @@
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  }
+}
+
+@layer utilities {
+  .mobile-rail {
+    @apply flex overflow-x-auto snap-x snap-mandatory -mx-4 px-4 pb-3 gap-4 sm:mx-0 sm:px-0 sm:pb-0 sm:grid sm:overflow-visible;
+    scrollbar-width: none;
+  }
+  .mobile-rail::-webkit-scrollbar { display: none; }
+  .mobile-rail > * {
+    @apply shrink-0 basis-[78%] snap-start sm:basis-auto;
   }
 }

@@ -119,7 +119,7 @@ const About = () => (
     <section className="section-padding bg-background">
       <div className="container-wide mx-auto">
         <AnimatedSection>
-          <div className="text-center mb-14">
+          <div className="text-center mb-8 sm:mb-14">
             <span className="text-accent text-sm font-semibold uppercase tracking-wider">Our Foundation</span>
             <h2 className="text-3xl sm:text-4xl font-heading font-bold mt-2 mb-4">Core Values</h2>
           </div>

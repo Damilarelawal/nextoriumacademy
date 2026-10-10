@@ -239,7 +239,7 @@ const Index = () => (
       <div className="container-wide mx-auto">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <AnimatedSection direction="left">
-            <img src={learningMovementImg} alt="Diverse children reading books with chalkboard illustrations of a rocket and learning ideas" className="rounded-2xl shadow-lg w-full max-w-lg mx-auto h-[300px] sm:h-[420px] lg:h-[480px] object-cover" loading="lazy" width={1500} height={1371} />
+            <img src={learningMovementImg} alt="Diverse children reading books with chalkboard illustrations of a rocket and learning ideas" className="rounded-2xl shadow-lg w-full max-w-lg mx-auto h-[220px] sm:h-[420px] lg:h-[480px] object-cover" loading="lazy" width={1500} height={1371} />
           </AnimatedSection>
           <AnimatedSection direction="right" delay={0.1}>
             <span className="text-accent text-sm font-semibold uppercase tracking-wider">About Us</span>
@@ -259,13 +259,13 @@ const Index = () => (
     <section className="section-padding bg-muted/50">
       <div className="container-wide mx-auto">
         <AnimatedSection>
-          <div className="text-center mb-14">
+          <div className="text-center mb-8 sm:mb-14">
             <span className="text-accent text-sm font-semibold uppercase tracking-wider">What We Do</span>
             <h2 className="text-3xl sm:text-4xl font-heading font-bold mt-2 mb-4">Comprehensive Learning, Globally Delivered</h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">From academic foundations to future-ready skills, we cover every dimension of your child's growth.</p>
           </div>
         </AnimatedSection>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5">
+        <div className="mobile-rail sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 sm:gap-5">
           {whatWeDo.map((item, i) => (
             <AnimatedSection key={item.title} delay={i * 0.1}>
               <div className="premium-card group hover:-translate-y-1 text-center h-full">
@@ -285,21 +285,21 @@ const Index = () => (
     <section className="section-padding bg-muted/50">
       <div className="container-wide mx-auto">
         <AnimatedSection>
-          <div className="text-center mb-14">
+          <div className="text-center mb-8 sm:mb-14">
             <span className="text-accent text-sm font-semibold uppercase tracking-wider">Why Nextorium</span>
             <h2 className="text-3xl sm:text-4xl font-heading font-bold mt-2 mb-4">What Sets Us Apart</h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">We don't just tutor — we mentor, inspire, and prepare students for the real world.</p>
           </div>
         </AnimatedSection>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6">
           {differentiators.map((d, i) => (
             <AnimatedSection key={d.title} delay={i * 0.08}>
               <div className="premium-card h-full hover:-translate-y-1 group">
-                <div className="w-11 h-11 rounded-xl bg-accent/10 flex items-center justify-center mb-4 group-hover:bg-accent group-hover:text-accent-foreground transition-colors">
+                <div className="w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-accent/10 flex items-center justify-center mb-3 sm:mb-4 group-hover:bg-accent group-hover:text-accent-foreground transition-colors">
                   <d.icon className="w-5 h-5 text-accent group-hover:text-accent-foreground transition-colors" />
                 </div>
-                <h3 className="font-heading font-semibold text-lg mb-2">{d.title}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">{d.desc}</p>
+                <h3 className="font-heading font-semibold text-sm sm:text-lg mb-1 sm:mb-2">{d.title}</h3>
+                <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">{d.desc}</p>
               </div>
             </AnimatedSection>
           ))}
@@ -312,13 +312,13 @@ const Index = () => (
     <section className="section-padding bg-muted/50">
       <div className="container-wide mx-auto">
         <AnimatedSection>
-          <div className="text-center mb-14">
+          <div className="text-center mb-8 sm:mb-14">
             <span className="text-accent text-sm font-semibold uppercase tracking-wider">Programs</span>
             <h2 className="text-3xl sm:text-4xl font-heading font-bold mt-2 mb-4">Explore Our Programs</h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">Supporting students at every stage — from UK Key Stages and US/Canada Grades to European primary, lower, and upper secondary.</p>
           </div>
         </AnimatedSection>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div className="mobile-rail sm:grid-cols-2 lg:grid-cols-3 sm:gap-5">
           {serviceCards.map((s, i) => (
             <AnimatedSection key={s.title} delay={i * 0.08}>
               <Link to="/services" className="premium-card block h-full hover:-translate-y-1 group">
@@ -339,12 +339,12 @@ const Index = () => (
     <section className="section-padding bg-background">
       <div className="container-wide mx-auto">
         <AnimatedSection>
-          <div className="text-center mb-14">
+          <div className="text-center mb-8 sm:mb-14">
             <span className="text-accent text-sm font-semibold uppercase tracking-wider">Impact</span>
             <h2 className="text-3xl sm:text-4xl font-heading font-bold mt-2 mb-4">Built for Student Success</h2>
           </div>
         </AnimatedSection>
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-8">
           <AnimatedCounter end={100} suffix="%" label="Personalized Learning Plans" />
           <AnimatedCounter end={20} suffix="+" label="Core Subjects Supported" />
           <AnimatedCounter end={4} label="Global Markets Served" />
@@ -358,7 +358,7 @@ const Index = () => (
       <div className="container-wide mx-auto">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <AnimatedSection direction="left">
-            <img src={tutoringImg} alt="Student wearing headphones and smiling while learning on a laptop in a classroom" className="rounded-2xl shadow-lg w-full max-w-lg mx-auto h-[300px] sm:h-[420px] lg:h-[480px] object-cover" loading="lazy" width={1024} height={683} />
+            <img src={tutoringImg} alt="Student wearing headphones and smiling while learning on a laptop in a classroom" className="rounded-2xl shadow-lg w-full max-w-lg mx-auto h-[220px] sm:h-[420px] lg:h-[480px] object-cover" loading="lazy" width={1024} height={683} />
           </AnimatedSection>
           <AnimatedSection direction="right" delay={0.1}>
             <span className="text-accent text-sm font-semibold uppercase tracking-wider">Our Approach</span>
@@ -386,12 +386,12 @@ const Index = () => (
     <section className="section-padding bg-background">
       <div className="container-wide mx-auto">
         <AnimatedSection>
-          <div className="text-center mb-14">
+          <div className="text-center mb-8 sm:mb-14">
             <span className="text-accent text-sm font-semibold uppercase tracking-wider">Testimonials</span>
             <h2 className="text-3xl sm:text-4xl font-heading font-bold mt-2 mb-4">What Families Are Saying</h2>
           </div>
         </AnimatedSection>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div className="mobile-rail sm:grid-cols-2 lg:grid-cols-4 sm:gap-5">
           {testimonials.map((t, i) => (
             <AnimatedSection key={t.name} delay={i * 0.1}>
               <div className="premium-card h-full">
@@ -416,12 +416,12 @@ const Index = () => (
     <section id="faq" className="section-padding bg-muted/50">
       <div className="container-narrow mx-auto">
         <AnimatedSection>
-          <div className="text-center mb-14">
+          <div className="text-center mb-8 sm:mb-14">
             <span className="text-accent text-sm font-semibold uppercase tracking-wider">FAQ</span>
             <h2 className="text-3xl sm:text-4xl font-heading font-bold mt-2 mb-4">Frequently Asked Questions</h2>
           </div>
         </AnimatedSection>
-        <div className="space-y-4">
+        <div className="space-y-2 sm:space-y-4">
           {faqs.map((faq, i) => (
             <AnimatedSection key={i} delay={i * 0.05}>
               <details className="premium-card group" >
