@@ -10,7 +10,7 @@ import { supabase } from "@/integrations/supabase/client";
 const contactInfo = [
   { icon: Mail, title: "Email Us", value: "nextoriumacademy@gmail.com", href: "mailto:nextoriumacademy@gmail.com" },
   { icon: Phone, title: "WhatsApp (Nigeria)", value: "+234 704 950 4465", href: "https://wa.me/2347049504465" },
-  { icon: Smartphone, title: "USA Contact", value: "Coming soon — reach us on WhatsApp or email in the meantime", href: "" },
+  { icon: Phone, title: "WhatsApp (USA)", value: "+1 229 642 5934", href: "https://wa.me/12296425934" },
   { icon: Clock, title: "Hours", value: "Mon–Sat: 24 hours | Sun: Closed", href: "" },
   { icon: MapPin, title: "Locations", value: "USA • Canada • UK • Europe • Nigeria", href: "" },
 ];
