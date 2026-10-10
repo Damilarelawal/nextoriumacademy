@@ -32,7 +32,13 @@ function getBotResponse(input: string): string {
   const lower = input.toLowerCase();
   for (const [pattern, response] of Object.entries(knowledgeBase)) {
     const keywords = pattern.split("|");
-    if (keywords.some((k) => lower.includes(k))) return response;
+    if (keywords.some((k) => {
+      // Whole-word match so "contact" doesn't trigger the "act" exam keyword
+      const escaped = k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const lead = /^\w/.test(k) ? "\\b" : "";
+      const trail = /\w$/.test(k) ? "\\b" : "";
+      return new RegExp(lead + escaped + trail).test(lower);
+    })) return response;
   }
   return `Thank you for your question! I'd love to help you with that.\n\nFor the most accurate answer, I'd recommend:\n• **Book a free consultation** — our advisors can help personally\n• **Email us** at nextoriumacademy@gmail.com\n• **Visit our Contact page** for more options\n\nIs there anything else I can help with? Try asking about our programs, pricing, or exams we support!`;
 }
