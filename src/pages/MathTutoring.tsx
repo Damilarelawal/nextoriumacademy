@@ -4,6 +4,8 @@ import AnimatedSection from "@/components/AnimatedSection";
 import CTASection from "@/components/CTASection";
 import { Button } from "@/components/ui/button";
 import { Calculator, TrendingUp, Globe2, CheckCircle2, ArrowRight, ArrowLeft } from "lucide-react";
+import { motion } from "framer-motion";
+import mathChalkboard from "@/assets/math-chalkboard.jpg.asset.json";
 
 /** Returns to the page the visitor came from; falls back to Services when they landed here directly. */
 const BackLink = () => {
