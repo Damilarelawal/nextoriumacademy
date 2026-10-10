@@ -142,7 +142,7 @@
 
   .cta-section {
     background-image: var(--gradient-hero);
-    @apply text-primary-foreground rounded-3xl p-8 sm:p-12 lg:p-16;
+    @apply text-primary-foreground rounded-2xl sm:rounded-3xl p-5 sm:p-12 lg:p-16;
   }
 
   .trust-strip {
