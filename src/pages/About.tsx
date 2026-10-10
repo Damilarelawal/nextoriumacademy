@@ -124,16 +124,20 @@ const About = () => (
             <h2 className="text-3xl sm:text-4xl font-heading font-bold mt-2 mb-4">Core Values</h2>
           </div>
         </AnimatedSection>
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5 sm:gap-5">
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-2 lg:grid-cols-5 sm:gap-5">
           {coreValues.map((v, i) => (
-            <AnimatedSection key={v.title} delay={i * 0.08}>
-              <div className="premium-card h-full hover:-translate-y-1 group flex items-start gap-4 sm:flex-col sm:items-center sm:text-center">
-                <div className="w-11 h-11 rounded-xl bg-accent/10 flex items-center justify-center shrink-0 sm:mx-auto sm:mb-4 group-hover:bg-accent transition-colors">
-                  <v.icon className="w-5 h-5 text-accent group-hover:text-accent-foreground transition-colors" />
+            <AnimatedSection
+              key={v.title}
+              delay={i * 0.08}
+              className={i === coreValues.length - 1 ? "col-span-2 sm:col-span-1" : ""}
+            >
+              <div className="premium-card h-full hover:-translate-y-1 group p-3 sm:p-8 flex flex-col items-start sm:items-center sm:text-center">
+                <div className="w-8 h-8 sm:w-11 sm:h-11 rounded-lg sm:rounded-xl bg-accent/10 flex items-center justify-center shrink-0 sm:mx-auto sm:mb-4 group-hover:bg-accent transition-colors">
+                  <v.icon className="w-4 h-4 sm:w-5 sm:h-5 text-accent group-hover:text-accent-foreground transition-colors" />
                 </div>
-                <div>
-                  <h3 className="font-heading font-semibold text-base mb-1 sm:mb-2">{v.title}</h3>
-                  <p className="text-xs text-muted-foreground leading-relaxed">{v.desc}</p>
+                <div className="mt-2 sm:mt-0">
+                  <h3 className="font-heading font-semibold text-sm sm:text-base mb-1 sm:mb-2">{v.title}</h3>
+                  <p className="text-[11px] sm:text-xs text-muted-foreground leading-relaxed">{v.desc}</p>
                 </div>
               </div>
             </AnimatedSection>
