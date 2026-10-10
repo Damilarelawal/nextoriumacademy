@@ -73,15 +73,17 @@ const Careers = () => {
               <h2 className="text-3xl sm:text-4xl font-heading font-bold mt-2 mb-4">Build Your Career With Nextorium</h2>
             </div>
           </AnimatedSection>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-2 lg:grid-cols-3 sm:gap-6">
             {whyJoin.map((item, i) => (
               <AnimatedSection key={item.title} delay={i * 0.08}>
-                <div className="premium-card h-full hover:-translate-y-1 group">
-                  <div className="w-11 h-11 rounded-xl bg-accent/10 flex items-center justify-center mb-4 group-hover:bg-accent transition-colors">
-                    <item.icon className="w-5 h-5 text-accent group-hover:text-accent-foreground transition-colors" />
+                <div className="premium-card h-full hover:-translate-y-1 group p-3 sm:p-8 flex flex-col items-start">
+                  <div className="w-8 h-8 sm:w-11 sm:h-11 rounded-lg sm:rounded-xl bg-accent/10 flex items-center justify-center shrink-0 group-hover:bg-accent transition-colors">
+                    <item.icon className="w-4 h-4 sm:w-5 sm:h-5 text-accent group-hover:text-accent-foreground transition-colors" />
                   </div>
-                  <h3 className="font-heading font-semibold text-lg mb-2">{item.title}</h3>
-                  <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
+                  <div className="mt-2 sm:mt-4">
+                    <h3 className="font-heading font-semibold text-sm sm:text-lg mb-1 sm:mb-2">{item.title}</h3>
+                    <p className="text-[11px] sm:text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
+                  </div>
                 </div>
               </AnimatedSection>
             ))}
@@ -98,12 +100,12 @@ const Careers = () => {
               <p className="text-muted-foreground">The ideal Nextorium team member brings…</p>
             </div>
           </AnimatedSection>
-          <div className="grid sm:grid-cols-2 gap-3 max-w-2xl mx-auto">
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-2 sm:gap-3 max-w-2xl mx-auto">
             {qualities.map((q, i) => (
               <AnimatedSection key={q} delay={i * 0.05}>
-                <div className="flex items-center gap-3 bg-card rounded-xl p-4 border border-border">
-                  <Users className="w-5 h-5 text-accent shrink-0" />
-                  <span className="text-sm font-medium">{q}</span>
+                <div className="flex items-center gap-2 sm:gap-3 bg-card rounded-lg sm:rounded-xl p-2.5 sm:p-4 border border-border h-full">
+                  <Users className="w-4 h-4 sm:w-5 sm:h-5 text-accent shrink-0" />
+                  <span className="text-[11px] sm:text-sm font-medium leading-snug">{q}</span>
                 </div>
               </AnimatedSection>
             ))}
