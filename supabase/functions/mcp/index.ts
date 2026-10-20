@@ -60,7 +60,11 @@ Start preparing at least 8-12 weeks before your test date. Here's a suggested br
 - Bring a fully charged device or ensure the testing center has power outlets.
 - Read every answer choice before selecting \u2014 the digital format makes it easy to click too quickly.
 
-The Digital SAT is a new challenge, but with the right preparation, you can absolutely achieve your target score. Start early, practice consistently, and trust the process.`,
+The Digital SAT is a new challenge, but with the right preparation, you can absolutely achieve your target score. Start early, practice consistently, and trust the process.
+
+### Get Expert SAT Help
+
+Want a personalized study plan? Explore our [online test preparation programs](/services#test-prep), strengthen the Math section with [online math tutoring](/services/math-tutoring), or [book a free consultation](/contact). Your first 2 weeks are free.`,
     author: "Dr. Sarah Chen",
     authorRole: "Head of Test Prep",
     date: "Mar 20, 2026",
@@ -119,7 +123,11 @@ The best approach is to take a full-length practice test for each under timed co
 
 ### Our Recommendation
 
-Don't overthink it. Take both practice tests, see where you score higher relative to the scale, and commit to that test. Spreading your preparation across both tests is less effective than focusing on one.`,
+Don't overthink it. Take both practice tests, see where you score higher relative to the scale, and commit to that test. Spreading your preparation across both tests is less effective than focusing on one.
+
+### Get Expert SAT and ACT Help
+
+Not sure which test fits? Our tutors can help you decide and prepare. See our [SAT and ACT test preparation](/services#test-prep), boost your score with [online math tutoring](/services/math-tutoring), or [book a free consultation](/contact). Your first 2 weeks are free.`,
     author: "James Okafor",
     authorRole: "Academic Advisor",
     date: "Mar 18, 2026",
@@ -246,7 +254,11 @@ Start by taking a full practice test to identify your current level and weakest 
 - Not answering all questions (there's no penalty for guessing)
 - Using memorized answers in Speaking (examiners can tell)
 
-With discipline and consistency, an 8-week preparation period is sufficient for most students to achieve their target band score.`,
+With discipline and consistency, an 8-week preparation period is sufficient for most students to achieve their target band score.
+
+### Get Expert IELTS Help
+
+Want a tutor to guide your 8 weeks? Explore our [IELTS and English test preparation](/services#test-prep) or [book a free consultation](/contact). Your first 2 weeks are free.`,
     author: "Dr. Sarah Chen",
     authorRole: "Head of Test Prep",
     date: "Mar 12, 2026",
