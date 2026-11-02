@@ -7,7 +7,7 @@ import { defineMcp } from "npm:@lovable.dev/mcp-js@3.4.0";
 
 // src/lib/mcp/tools/list-articles.ts
 import { defineTool } from "npm:@lovable.dev/mcp-js@3.4.0";
-import { z } from "npm:zod@^4.4.3";
+import { z } from "npm:zod@^4.6.6";
 
 // src/data/articles.ts
 var articles = [
@@ -665,7 +665,7 @@ var list_articles_default = defineTool({
 
 // src/lib/mcp/tools/get-article.ts
 import { defineTool as defineTool2 } from "npm:@lovable.dev/mcp-js@3.4.0";
-import { z as z2 } from "npm:zod@^4.4.3";
+import { z as z2 } from "npm:zod@^4.6.6";
 var get_article_default = defineTool2({
   name: "get_article",
   title: "Get blog article",
