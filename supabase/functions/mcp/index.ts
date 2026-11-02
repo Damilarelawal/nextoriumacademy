@@ -3,10 +3,10 @@
 // supabase function: mcp
 // Bundled from src/lib/mcp/index.ts by @lovable.dev/mcp-js.
 // src/lib/mcp/index.ts
-import { defineMcp } from "npm:@lovable.dev/mcp-js@0.24.0";
+import { defineMcp } from "npm:@lovable.dev/mcp-js@3.4.0";
 
 // src/lib/mcp/tools/list-articles.ts
-import { defineTool } from "npm:@lovable.dev/mcp-js@0.24.0";
+import { defineTool } from "npm:@lovable.dev/mcp-js@3.4.0";
 import { z } from "npm:zod@^4.4.3";
 
 // src/data/articles.ts
@@ -664,7 +664,7 @@ var list_articles_default = defineTool({
 });
 
 // src/lib/mcp/tools/get-article.ts
-import { defineTool as defineTool2 } from "npm:@lovable.dev/mcp-js@0.24.0";
+import { defineTool as defineTool2 } from "npm:@lovable.dev/mcp-js@3.4.0";
 import { z as z2 } from "npm:zod@^4.4.3";
 var get_article_default = defineTool2({
   name: "get_article",
@@ -691,7 +691,7 @@ ${article.content}` }],
 });
 
 // src/lib/mcp/tools/list-services.ts
-import { defineTool as defineTool3 } from "npm:@lovable.dev/mcp-js@0.24.0";
+import { defineTool as defineTool3 } from "npm:@lovable.dev/mcp-js@3.4.0";
 var services = [
   { name: "Academic Tutoring", description: "Primary, middle, and high school tutoring across core subjects (math, sciences, English, humanities)." },
   { name: "Test Preparation", description: "Prep for SAT, ACT, PSAT, GCSE, IGCSE, A-Levels, 11+/13+, UKiset, IELTS, TOEFL, JAMB, WAEC, NECO, SSAT, CAEL, CELPIP, GED, GMAT, IB, and AP Exams." },
@@ -712,7 +712,7 @@ var list_services_default = defineTool3({
 });
 
 // src/lib/mcp/tools/get-contact-info.ts
-import { defineTool as defineTool4 } from "npm:@lovable.dev/mcp-js@0.24.0";
+import { defineTool as defineTool4 } from "npm:@lovable.dev/mcp-js@3.4.0";
 var contact = {
   organization: "Nextorium Academy Consult",
   email: "nextoriumacademy@gmail.com",
@@ -747,5 +747,5 @@ var mcp_default = defineMcp({
 });
 
 // lovable-mcp-supabase-entry.ts
-import { createSupabaseHandler } from "npm:@lovable.dev/mcp-js@0.24.0/stacks/supabase";
+import { createSupabaseHandler } from "npm:@lovable.dev/mcp-js@3.4.0/stacks/supabase";
 Deno.serve(createSupabaseHandler(mcp_default, { functionName: "mcp" }));
