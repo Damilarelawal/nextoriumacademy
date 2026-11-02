@@ -17,7 +17,7 @@ export default defineTool({
     }
     return {
       content: [{ type: "text", text: `# ${article.title}\n\n${article.summary}\n\n${article.content}` }],
-      structuredContent: { article },
+      structuredContent: { article: JSON.parse(JSON.stringify(article)) },
     };
   },
 });

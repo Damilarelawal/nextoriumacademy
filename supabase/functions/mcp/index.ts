@@ -685,7 +685,7 @@ var get_article_default = defineTool2({
 ${article.summary}
 
 ${article.content}` }],
-      structuredContent: { article }
+      structuredContent: { article: JSON.parse(JSON.stringify(article)) }
     };
   }
 });
